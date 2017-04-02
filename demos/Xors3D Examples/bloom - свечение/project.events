@@ -1,0 +1,196 @@
+a:1:{s:5:"form1";a:4:{s:8:"--fmedit";a:0:{}s:4:"game";a:1:{s:7:"ontimer";s:1911:"global $camera, $cameraspeed, $mxs, $mys, $mousespeed, $camerasmoothness, $camxa, $camya,
+    $cube, $enable, $texture, $texture2, $poly;
+
+#======================================== основной цикличный код программы
+if(xWinMessage("WM_CLOSE") or xKeyDown(KEY_ESCAPE)){
+    $self->enable = false;
+    xDestroyRenderWindow();
+    xShowPointer();
+    return;
+}
+
+// camera control
+if(xKeyDown(KEY_W)) xMoveEntity($camera,  0,  0,  $cameraspeed);
+if(xKeyDown(KEY_S)) xMoveEntity($camera,  0,  0, -$cameraspeed);
+if(xKeyDown(KEY_A)) xMoveEntity($camera, -$cameraspeed,  0,  0);
+if(xKeyDown(KEY_D)) xMoveEntity($camera,  $cameraspeed,  0,  0);
+if(xKeyDown(KEY_SPACE)) xMoveEntity($camera,  0,  $cameraspeed,  0);
+if(xKeyDown(KEY_LSHIFT)) xMoveEntity($camera,  0,  -$cameraspeed,  0);
+
+$mxs   = CurveValue(xMouseXSpeed() * $mousespeed, $mxs, $camerasmoothness);
+$mys   = CurveValue(xMouseYSpeed() * $mousespeed, $mys, $camerasmoothness);
+$camxa = fmod($camxa - $mxs, 360);
+$camya = $camya + $mys;
+if($camya < -89) $camya = -89;
+if($camya >  89) $camya =  89;
+xMoveMouse(xGraphicsWidth() / 2, xGraphicsHeight() / 2);
+xRotateEntity($camera, $camya, $camxa, 0);
+
+// turn teapot
+xTurnEntity($cube, 0, 1, 0);
+
+// switch bloom
+if(xMouseHit(1))
+    $enable = !$enable;
+
+// render scene
+xRenderWorld();
+
+// bloom
+if($enable == true){
+	xStretchBackBuffer($texture, 0, 0, 256, 256, 0);
+	xStretchBackBuffer($texture2, 0, 0, 800, 600, 0);
+	xSetEffectTechnique($poly, "Diffuse");
+	xRenderPostEffect($poly);
+	xStretchBackBuffer($texture, 0, 0, 256, 256, 0);
+	xSetEffectTechnique($poly, "DiffuseH");
+	xRenderPostEffect($poly);
+	xStretchBackBuffer($texture, 0, 0, 256, 256, 0);
+	xSetEffectTechnique($poly, "DiffuseV");
+	xRenderPostEffect($poly);
+}
+
+// draw texts
+xText(40, 30, "FPS: ".xGetFPS());
+xText(40, 50, "Left Mouse Button - enable\\disable bloom");
+
+// draw scene
+xFlip();";}s:6:"xors3d";N;s:5:"start";a:1:{s:7:"ontimer";s:4558:"global $camera, $cameraspeed, $mxs, $mys, $mousespeed, $camerasmoothness, $camxa, $camya,
+    $cube, $enable, $texture, $texture2, $poly;
+
+#======================================== Запуск и настройка Xors3D
+function CurveValue($newvalue, $oldvalue, $increments){
+    if($increments >  1) $oldvalue = $oldvalue - ($oldvalue - $newvalue) / $increments;
+    if($increments <= 1) $oldvalue = $newvalue;
+    return $oldvalue;
+}
+
+function CreateSkyBox($skyPath='data/skybox/'){
+    $skybox = xCreateMesh();
+    // Left
+	$texturePath = $skyPath."left.jpg";
+	$texture = xLoadTexture($texturePath, 49);
+	$brush = xCreateBrush();
+	xBrushTexture($brush, $texture);
+	$surface = xCreateSurface($skybox, $brush);
+	$v0 = xAddVertex($surface, -1,  1, -1, 0, 0);
+	$v1 = xAddVertex($surface, -1,  1,  1, 1, 0);
+	$v2 = xAddVertex($surface, -1, -1, -1, 0, 1);
+	$v3 = xAddVertex($surface, -1, -1,  1, 1, 1);
+	xAddTriangle($surface, $v2, $v1, $v0);
+	xAddTriangle($surface, $v1, $v2, $v3);
+   // Front
+	$texturePath = $skyPath."front.jpg";
+	$texture = xLoadTexture($texturePath, 49);
+	$brush = xCreateBrush();
+	xBrushTexture($brush, $texture);
+	$surface = xCreateSurface($skybox, $brush);
+	$v0 = xAddVertex($surface, -1,  1, 1, 0, 0);
+	$v1 = xAddVertex($surface,  1,  1, 1, 1, 0);
+	$v2 = xAddVertex($surface, -1, -1, 1, 0, 1);
+	$v3 = xAddVertex($surface,  1, -1, 1, 1, 1);
+	xAddTriangle($surface, $v2, $v1, $v0);
+	xAddTriangle($surface, $v1, $v2, $v3);
+   // Right
+	$texturePath = $skyPath."right.jpg";
+	$texture = xLoadTexture($texturePath, 49);
+	$brush = xCreateBrush();
+	xBrushTexture($brush, $texture);
+	$surface = xCreateSurface($skybox, $brush);
+	$v0 = xAddVertex($surface, 1,  1,  1, 0, 0);
+	$v1 = xAddVertex($surface, 1,  1, -1, 1, 0);
+	$v2 = xAddVertex($surface, 1, -1,  1, 0, 1);
+	$v3 = xAddVertex($surface, 1, -1, -1, 1, 1);
+	xAddTriangle($surface, $v2, $v1, $v0);
+	xAddTriangle($surface, $v1, $v2, $v3);
+   // Back
+	$texturePath = $skyPath."back.jpg";
+	$texture = xLoadTexture($texturePath, 49);
+	$brush = xCreateBrush();
+	xBrushTexture($brush, $texture);
+	$surface = xCreateSurface($skybox, $brush);
+	$v0 = xAddVertex($surface,  1,  1, -1, 0, 0);
+	$v1 = xAddVertex($surface, -1,  1, -1, 1, 0);
+	$v2 = xAddVertex($surface,  1, -1, -1, 0, 1);
+	$v3 = xAddVertex($surface, -1, -1, -1, 1, 1);
+	xAddTriangle($surface, $v2, $v1, $v0);
+	xAddTriangle($surface, $v1, $v2, $v3);
+   // Top
+	$texturePath = $skyPath."top.jpg";
+	$texture = xLoadTexture($texturePath, 49);
+	$brush = xCreateBrush();
+	xBrushTexture($brush, $texture);
+	$surface = xCreateSurface($skybox, $brush);
+	$v0 = xAddVertex($surface, -1, 1,  1, 0, 0);
+	$v1 = xAddVertex($surface, -1, 1, -1, 1, 0);
+	$v2 = xAddVertex($surface,  1, 1,  1, 0, 1);
+	$v3 = xAddVertex($surface,  1, 1, -1, 1, 1);
+	xAddTriangle($surface, $v2, $v1, $v0);
+	xAddTriangle($surface, $v1, $v2, $v3);
+    // set FX flags
+    xEntityFX($skybox, 1);
+    xFlipMesh($skybox);
+    xUpdateNormals($skybox);
+	return $skybox;
+}
+
+// set graphics mode
+xGraphics3D(800, 600, 32, false, true); // xGraphics3D(800, 600, 32, false, true);
+#xAppTitle("Bloom sample");
+
+// create camera
+$camera = xCreateCamera();
+xCameraRange($camera, 0.9, 3000);
+xPositionEntity($camera, 10, 0, -20);
+xRotateEntity($camera, -10, 20, 0);
+
+// create scene
+$cube = xLoadMesh("data/teapot.b3d");
+xPositionEntity($cube, 0, 0, 5);
+xScaleMesh($cube, 0.3, 0.3, 0.3);
+$texture1 = xLoadTexture("data/tex_bloom.jpg");
+xEntityTexture($cube, $texture1);
+
+// create light
+$light = xCreateLight();
+
+// create posteffect poly
+$poly = xCreatePostEffectPoly($camera, 1);
+
+// create posteffect textures
+$texture  = xCreateTexture(256, 256);
+$texture2 = xCreateTexture(800, 600);
+
+// load posteffect shader
+$shader = xLoadFXFile("data/Bloom.fx");
+
+xSetEntityEffect($poly, $shader);
+xSetEffectTechnique($poly, "Diffuse");
+xSetEffectMatrixSemantic($poly, "MatWorldViewProj", WORLDVIEWPROJ);
+xSetEffectTexture($poly, "tDiffuse", $texture);
+xSetEffectTexture($poly, "tEmissive", $texture2);
+
+// create skybox
+$sky = CreateSkyBox();
+xScaleEntity($sky, 1000, 500, 1000);
+xPositionEntity($sky, 0, 200, 0);
+
+// create cube
+$cube2 = xCreateCube();
+xPositionEntity($cube2, 0, 0, 30);
+xScaleEntity($cube2, 5, 5, 5);
+
+// params
+$enable = true;
+
+// for mouse look
+xMoveMouse(xGraphicsWidth() / 2, xGraphicsHeight() / 2);
+$mousespeed       = 0.08;
+$cameraspeed      = 0.2;
+$camerasmoothness = 4.5;
+$mxs   = 0;
+$mys   = 0;
+$camxa = 0;
+$camya = 0;
+
+c("game")->enable = 1;";}}}

@@ -1,0 +1,22 @@
+a:1:{s:5:"form1";a:7:{s:7:"button1";a:1:{s:7:"onclick";s:254:"global $new_Panel, $sampleMovie, $OpenVideo;
+
+$OpenVideo = c("openDlg1");
+if( $OpenVideo->execute() )
+{
+	$sampleMovie = Movie_Load_new( c("scrollBox1")->handle, $OpenVideo->fileName, true, c("scrollBox1")->w, c("scrollBox1")->h, 0, 0, "caption");
+}";}s:8:"--fmedit";a:2:{s:8:"onresize";s:228:"global $new_Panel,$sampleMovie;
+if(strlen($sampleMovie)>=1){
+$new_Panel->Width = c("scrollBox1")->w;
+$new_Panel->Height = c("scrollBox1")->h;
+InitVideo()->xMovie_SetSize($sampleMovie,$new_Panel->Width,$new_Panel->Height);
+}";s:6:"onshow";s:34:"c("Form1")->doubleBuffered = true;";}s:7:"button2";a:1:{s:7:"onclick";s:84:"global $sampleMovie;
+if(strlen($sampleMovie)>=1){
+    Movie_Play($sampleMovie);
+}";}s:7:"button3";a:1:{s:7:"onclick";s:84:"global $sampleMovie;
+if(strlen($sampleMovie)>=1){
+    Movie_Stop($sampleMovie);
+}";}s:7:"button4";a:1:{s:7:"onclick";s:113:"global $sampleMovie;
+if(strlen($sampleMovie)>=1){
+  //  Movie_Pause($sampleMovie);
+  pause_2($sampleMovie);
+}";}s:10:"scrollbox1";a:0:{}s:9:"progress1";a:1:{s:11:"onmousemove";s:0:"";}}}

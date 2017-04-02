@@ -1,0 +1,1 @@
+a:1:{s:4:"main";a:2:{s:8:"--fmedit";a:1:{s:8:"oncreate";s:39:"c("combobox1")->text = GetDeviceName();";}s:9:"combobox1";a:1:{s:8:"onselect";s:63:"InitializeCam(c("panel1")->handle,c("combobox1")->itemIndex+1);";}}}

@@ -1,0 +1,162 @@
+a:1:{s:5:"form1";a:4:{s:8:"--fmedit";a:0:{}s:4:"game";a:1:{s:7:"ontimer";s:2350:"global $camera, $mousespeed, $mxs, $mys, $camerasmoothness, $camxa, $camya,
+    $unitCnt, $lastx, $lasty, $units, $seq, $speed, $forceSoftware, $shader, $cameraspeed;
+
+#======================================== основной цикличный код программы
+if(xWinMessage("WM_CLOSE") or xKeyDown(KEY_ESCAPE)){
+    $self->enable = false;
+    xDestroyRenderWindow();
+    xShowPointer();
+    return;
+}
+
+// camera control
+if(xKeyDown(KEY_W)) xMoveEntity($camera,  0,  0,  $cameraspeed);
+if(xKeyDown(KEY_S)) xMoveEntity($camera,  0,  0, -$cameraspeed);
+if(xKeyDown(KEY_A)) xMoveEntity($camera, -$cameraspeed,  0,  0);
+if(xKeyDown(KEY_D)) xMoveEntity($camera,  $cameraspeed,  0,  0);
+if(xKeyDown(KEY_SPACE)) xMoveEntity($camera,  0,  $cameraspeed,  0);
+if(xKeyDown(KEY_LSHIFT)) xMoveEntity($camera,  0,  -$cameraspeed,  0);
+
+$mxs   = CurveValue(xMouseXSpeed() * $mousespeed, $mxs, $camerasmoothness);
+$mys   = CurveValue(xMouseYSpeed() * $mousespeed, $mys, $camerasmoothness);
+$camxa = fmod($camxa - $mxs, 360);
+$camya = $camya + $mys;
+if($camya < -89) $camya = -89;
+if($camya >  89) $camya =  89;
+xMoveMouse(xGraphicsWidth() / 2, xGraphicsHeight() / 2);
+xRotateEntity($camera, $camya, $camxa, 0);
+
+// add a new unit
+if(xMouseHit(1)){
+	$unitCnt++;
+	$lastx = $lastx + 1;
+	if($lastx > 9){
+		$lastx = 0;
+		$lasty++;
+	}
+	$units[$lasty * 10 + $lastx] = xCopyEntity($units[rand(0,1)]);
+	xRotateEntity($units[$lasty * 10 + $lastx], 0, 180, 0);
+	xPositionEntity($units[$lasty * 10 + $lastx], $lastx * 2 - 9, 0, $lasty * 2);
+	$seq   = (rand(0,2)) + 1;
+	$speed = ($seq == 1 ? 0 : 1);
+	xAnimate($units[$lasty * 10 + $lastx], 1, $speed, $seq);
+	// if we use hardware skinning
+	if(xGetMaxVertexShaderVersion() > -1 && $forceSoftware == false){
+		// assign it to mesh
+		xSetEntityEffect($units[$lasty * 10 + $lastx], $shader);
+		// setup constant name for bones matrices
+		xSetBonesArrayName($units[$lasty * 10 + $lastx], "bonesMatrixArray");
+		// setup technique
+		xSetEffectTechnique($units[$lasty * 10 + $lastx], "Skinned");
+	}
+}
+
+// update animations
+xUpdateWorld();
+
+// render scene
+xRenderWorld();
+
+// draw text
+xText(10, 10, "Left Mouse Button - Add new unit");
+xText(10, 30, "FPS: ".xGetFPS());
+xText(10, 50, "TrisRendered: ".xTrisRendered());
+xText(10, 70, "Units: ".$unitCnt);
+
+// switch back buffer
+xFlip();";}s:6:"xors3d";N;s:5:"start";a:1:{s:7:"ontimer";s:3038:"global $camera, $mousespeed, $mxs, $mys, $camerasmoothness, $camxa, $camya,
+    $unitCnt, $lastx, $lasty, $units, $seq, $speed, $forceSoftware, $shader, $cameraspeed;
+
+#======================================== Запуск и настройка Xors3D
+function CurveValue($newvalue, $oldvalue, $increments){
+    if($increments >  1) $oldvalue = $oldvalue - ($oldvalue - $newvalue) / $increments;
+    if($increments <= 1) $oldvalue = $newvalue;
+    return $oldvalue;
+}
+
+// setup maximum supported AntiAlias Type
+xSetAntiAliasType(xGetMaxAntiAlias());
+// set application window caption
+# xAppTitle("Army sample");
+// initialize graphics mode
+xGraphics3D(800, 600, 32, false, false);
+xSetEngineSetting("LoadMesh::RelativePaths", "false");
+// hide mouse pointer
+xHidePointer();
+// enable antialiasing
+xAntiAlias(true);
+// create camera
+$camera = xCreateCamera();
+// position camera
+xPositionEntity($camera, 0, 2, -5);
+// set this to true to use software skinning
+$forceSoftware = false;
+
+$shader = 0;
+// if shaders are supported (their version is greater than or equal to 1.1)
+// then use them for hardware skinning, else use software skinning
+if(xGetMaxVertexShaderVersion() > -1 && $forceSoftware == false){
+	xSetSkinningMethod(SKIN_HARDWARE);
+	$shader = xLoadFXFile("data/skinning.fx");
+}else
+	xSetSkinningMethod(SKIN_SOFTWARE);
+
+// create units
+$animIndle  = 1;
+$animRun    = 2;
+$animAttack = 3;
+$units = array();
+$unitCnt = 0;
+$lastx = 0;
+$lasty = 0;
+
+for($y = 0; $y < 1; $y++){
+	for($x = 0; $x < 10; $x++){
+		if(($y * 10 + $x) == 0){
+			// loading skinned mesh
+			$units[0] = xLoadAnimMesh("data/hazar.b3d");
+			// extract animation sequences
+			xExtractAnimSeq($units[0], 2, 4);
+			xExtractAnimSeq($units[0], 20, 59);
+			xExtractAnimSeq($units[0], 99, 129);
+		}elseif(($y * 10 + $x) == 1){
+			// loading skinned mesh
+			$units[1] = xLoadAnimMesh("data/kuznec.b3d");
+			// extract animation sequences
+			xExtractAnimSeq($units[1], 2, 4);
+			xExtractAnimSeq($units[1], 20, 59);
+			xExtractAnimSeq($units[1], 99, 129);
+		}else{
+			$units[$y * 10 + $x] = xCopyEntity($units[rand(0,1)]);
+		}
+		xRotateEntity($units[$y * 10 + $x], 0, 180, 0);
+		xPositionEntity($units[$y * 10 + $x], $x * 2 - 9, 0, $y * 2);
+		$seq   = (rand(0,2)) + 1;
+		$speed = ($seq == 1 ? 0.1 : 1);
+		xAnimate($units[$y * 10 + $x], 1, $speed, $seq);
+		// if we use hardware skinning
+		if(xGetMaxVertexShaderVersion() > -1 && $forceSoftware == false){
+			// assign it to mesh
+			xSetEntityEffect($units[$y * 10 + $x], $shader);
+			// setup constant name for bones matrices
+			xSetBonesArrayName($units[$y * 10 + $x], "bonesMatrixArray");
+			// setup technique
+			xSetEffectTechnique($units[$y * 10 + $x], "Skinned");
+		}
+		$unitCnt++;
+		$lastx = $x;
+		$lasty = $y;
+	}
+}
+
+// for mouse look
+xMoveMouse(xGraphicsWidth() / 2, xGraphicsHeight() / 2);
+$mousespeed       = 0.08;
+$cameraspeed      = 0.2;
+$camerasmoothness = 4.5;
+$mxs   = 0;
+$mys   = 0;
+$camxa = 0;
+$camya = 0;
+
+c("game")->enable = 1;";}}}

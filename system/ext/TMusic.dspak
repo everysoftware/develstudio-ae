@@ -1,0 +1,5 @@
+[main]
+name = TMusic
+ver = 1.0.0.0
+author = Resh
+desc = Проигрывание музыки в потоке

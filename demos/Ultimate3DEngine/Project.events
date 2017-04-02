@@ -1,0 +1,131 @@
+a:1:{s:5:"form1";a:6:{s:8:"--fmedit";a:3:{s:7:"onclose";s:10:"Cleanup();";s:10:"onkeypress";s:80:"switch(ord($key)){
+case 27: // ESC
+Cleanup();
+c("Form1")->close();
+break;
+}";s:8:"oncreate";s:2774:"global $CAMERA,$ak47,$cub,$form,$space_jump_active,$fffc,$map;//Глобальные переменные
+//Ultimate3d(0,c("Form1"),"");// Плохо работает
+
+$fullscreen=0; // 1 - Полный экран, 0 - не полный экран
+$form=c("Form1");// На какой форме будет отрисовка изображения
+if($fullscreen==0){// Проверяем какой режим установлен
+InitUltimate3D($form->handle,0, 0, $form->w, $form->h, 32, 1.0, 0.0, 0, $caption); // Инцализация движка на форму в не полном режиме
+}else{ // Если у нас 1 то мы устанавливаем полный экран для окна игры
+$form->h=$SCREEN->height; // Устанавливаем полный экран по высоте
+$form->w=$SCREEN->width; // Устанавливаем полный экран по ширине
+InitUltimate3D($form->handle,0, 0, $form->w, $form->h, 32, 1.0, 0.0, 0, $caption); // Инцализация движка на форму в полном режиме
+$form->formStyle = fsStayOnTop;// Ставим окно поверх всего что есть
+$form->borderStyle = bsNone; // Убираем форму рамки
+} // End
+
+SetFont(0.0, "Cs", 8.0, 0.0); // Задаем фон иначе на экране не будет видно текста
+LoadBackground("gfx/back.jpg");//Небо
+SetTexturePath("Data/textures/");//Корень текстур
+
+$CAMERA = new Camera;//Создаем камеру так как компонент камера тупит
+$CAMERA->x=-1089;//Первоначальная позыция камеры на карте
+$CAMERA->y=0; // Позиция камеры по y
+$CAMERA->z=-179; // Позиция камеры по z
+$CAMERA->roty0=100; // Поворот камеры
+$CAMERA->rotx0=90; // Куда будет смотреть вверх или вниз
+$CAMERA->speed=6.5; // Скорость камеры
+$CAMERA->minimal_level_distance = 27;//Дистанция камеры от стен(чтобы ствол не заходил в стенку)
+
+$map = new Model;
+$map->x = 0;
+$map->y = 0;
+$map->z = 0;
+$map->LoadMesh("Data/maps/crosfire.ms3d",'');//Загружаем модель
+$map->SetObjectSolidity(1,0);//Делаем карту твердой(модель)
+$map->rotx = 90;
+$map->roty = 0;
+$map->rotz = 0;
+
+
+$ak47 = new Model;//Создаем новую модель ак47
+SetTexturePath("Data/weapons/");//корень текстур для ак47
+$ak47->LoadMesh('Data/weapons/ak47.ms3d','');//Загружаем модель
+$ak47->frame = 30;//Первоначальная позыция анимации ак47
+$ak47->shot_frame1=153;//создаем новые переменые чтоб знать где начало стрельбы
+$ak47->shot_frame2=169;//конец стрельбы
+$ak47->reload_frame1=30;//начало перезарядки
+$ak47->reload_frame2=121;//конец перезарядки
+
+$cub = new Cube;// создаем куб
+$cub->originx=0;
+$cub->originy=0;
+$cub->originz=0;
+$cub->x=-150;
+$cub->y=100;
+$cub->z=-150;
+$cub->rotx=20;
+$cub->width=20;
+$cub->height=20;
+$cub->depth2=20;
+$cub->texture=-1; // присваиваем индекс оружию
+$cub->CreateCube();
+$cub->SetObjectSolidity(1,0); // делаем куб твердым
+$cub->texture= LoadTexture(1,"gfx\crate.jpg",0,0); // ставим текстуру на куб
+
+$sound= c("sound"); //проигрыватель звуков
+$sound->open('sound\mp3\con_sound5.mp3'); // приветствия
+$sound->play(); // запускаем звук
+
+$fffc=0;";}s:11:"clearmemory";a:1:{s:7:"ontimer";s:228:"global $FPS; // глобальная переменная для fps
+//ClearMemory_SetProcessWorkingSetSize(); //умная функция для очистки мусора из памяти
+c("Form1")->caption = "FPS: ".$FPS; // выводим fps на заголовок формы
+$FPS=0; //обнуляем fps";}s:5:"sound";N;s:9:"ak47sound";N;s:6:"player";N;s:6:"timer1";a:1:{s:7:"ontimer";s:2185:"global $CAMERA,$FPS,$ak47,$shoot,$sp_ak,$cub,$space_jump_active,$fffc,$map;//глобальные переменые
+Present();//начало сцены
+$FPS+=1;//фпс
+$CAMERA->auto_control();//функция для контроля камеры WSAD+гравитация+столкновение
+$ak47->x = $CAMERA->x;//Прикрепляем ствол ак47 к камере по х
+$ak47->y = $CAMERA->y;//Прикрепляем ствол ак47 к камере по y
+$ak47->z = $CAMERA->z+60;//Прикрепляем ствол ак47 к камере по z
+$ak47->rotx = -$CAMERA->rotx;// и т.д.
+$ak47->roty = $CAMERA->roty+180;
+$ak47->rotz = $CAMERA->rotz;
+$mouse_left = keyboard_check('MOUSE_LEFT');//вылавлюем событие нажатия левой кнопки мыши
+$mouse_right = keyboard_check('R');//вылавлюем событие нажатия R
+//Дальше идет переустановки анимаций ак47 в зависимости что нажали
+$wpn_ak77_sound=c("ak47Sound"); // Проигрыватель звуков для AK 47
+if($mouse_left==1 && $shoot!=1 && $shoot!=2){
+$shoot = 1;
+$ak47->frame = $ak47->shot_frame1;
+$wpn_ak77_sound->open('sound\ak47\ak47-1.wav'); //ставим звук для стрельбы
+$wpn_ak77_sound->play();// проигрываем звук
+}
+if($mouse_left==1){// анимация стрельбы
+$sp_ak+=0.1;
+if($sp_ak>=1){$sp_ak=1;}}else{$sp_ak=0;}
+if($shoot==1 && $ak47->frame <= $ak47->shot_frame2-2 || $shoot==2 && $ak47->frame <= $ak47->reload_frame2-1){
+$ak47->frame+=0.9+$sp_ak; // ускарения стрельбы максимум 0.9 от 0.0
+}else{
+$ak47->frame=30;
+$shoot=0;
+}
+if($mouse_right==1){//перезарядка
+$shoot = 2;
+$ak47->frame = $ak47->reload_frame1;
+$wpn_ak77_sound->open('sound\ak47\ak74_reload.ogg'); //ставим звук для перезарядки ak47
+$wpn_ak77_sound->play();// проигрываем звук
+}
+$cub->rotx+=1;//крутим куб
+$cub->rotz+=2;
+$cub->roty+=3;
+$cub->Step();//прорисовка куба
+$ak47->Step();//прорисовка ак47
+
+$map->Step();//прорисовка карты
+TransmitDouble(0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0);
+DrawTextU3D(0, 1, 1, "X: ".$CAMERA->x."\nY: ".$CAMERA->y."\nZ: ".$CAMERA->z."\nfffc: ".$fffc); // выводим текст
+
+$Space_speed=12; // высота прижка
+$space_jump = keyboard_check('Space');//на Space прижок
+if($space_jump==1 && $fffc==0){ // зафиксировали нажатия зайдем в цикл
+$CAMERA->falling_speed=$Space_speed;
+$fffc=1;
+}
+if($space_jump==0 && $fffc==1){
+$fffc=0;
+}
+Render();";}}}

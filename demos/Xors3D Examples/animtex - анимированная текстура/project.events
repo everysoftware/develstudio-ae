@@ -1,0 +1,75 @@
+a:1:{s:5:"form1";a:7:{s:9:"combobox1";a:1:{s:8:"onchange";s:222:"global $anim_tex;
+$flag = constant(trim($self->items->selected));
+if($flag !== NULL){
+    if($anim_tex)
+        xFreeTexture($anim_tex);
+    $anim_tex = xLoadAnimTexture("data/boomstrip.bmp", $flag, 64, 64, 0, 39);
+}";}s:9:"combobox2";a:1:{s:8:"onchange";s:124:"global $anim_tex;
+$flag = constant(trim($self->items->selected));
+if($flag !== NULL){
+    xSetTextureFiltering($flag);
+}";}s:9:"checkbox1";a:1:{s:7:"onclick";s:27:"xAntiAlias($self->checked);";}s:8:"--fmedit";a:0:{}s:4:"game";a:1:{s:7:"ontimer";s:954:"global $frame, $cube, $anim_tex;
+
+#======================================== основной цикличный код программы
+if(xWinMessage("WM_CLOSE") or xKeyDown(KEY_ESCAPE)){
+    $self->enable = false;
+    xDestroyRenderWindow();
+    return;
+}
+
+// кадры
+$frame < 38 ? $frame += 0.6 : $frame = 0;
+
+// наложение кадра текстуры на куб
+xEntityTexture($cube, $anim_tex, $frame);
+
+// поворот куба
+$pitch = 0;
+$yaw   = 0;
+$roll  = 0;
+
+if(xKeyDown(208)) $pitch = -1;
+if(xKeyDown(200)) $pitch =  1;
+if(xKeyDown(203)) $yaw   = -1;
+if(xKeyDown(205)) $yaw   =  1;
+if(xKeyDown(45))  $roll  = -1;
+if(xKeyDown(44))  $roll  =  1;
+xTurnEntity($cube, $pitch, $yaw, $roll);
+
+// отрисовывает изображения с камер в буфера
+xRenderWorld();
+
+// вывод служебной информации
+xColor(0, 0, 0);
+xText(10, 10, "Up|Down|Left|Right|Z|X - rotate cube " );
+xText(10, 30, "FPS: ".xGetFPS());
+xText(10, 50, "Frame: ".$frame);
+
+// вывод изображения из буфера
+xFlip();";}s:6:"xors3d";N;s:5:"start";a:1:{s:7:"ontimer";s:758:"global $frame, $cube, $anim_tex;
+
+#======================================== Запуск и настройка Xors3D
+// инициализация
+# xAppTitle("Animation texture");
+xGraphics3D(800, 600, 32, false, true);
+// сглаживание
+xAntiAlias(true);
+// режим фильтации текстур
+xSetTextureFiltering(TF_ANISOTROPIC);
+// камера
+$camera = xCreateCamera();
+xPositionEntity($camera, 0, 4, -120);
+// свет
+$light = xCreateLight();
+xRotateEntity($light, -45, 0, 0);
+// куб
+$cube = xCreateCube();
+// загрузка анимированной текстуры
+xScaleEntity($cube, 20, 20, 20);
+$anim_tex = xLoadAnimTexture("data/boomstrip.bmp", 0, 64, 64, 0, 39);
+// цвет фона
+xCameraClsColor($camera, 192, 192, 192);
+// загрузка шрифта
+xSetFont(xLoadFont("Tahoma", 10));
+
+c("game")->enable = 1;";}}}

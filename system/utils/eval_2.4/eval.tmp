@@ -1,0 +1,4 @@
+pre($self); // пример выполнения кода через eval
+global $fmEdit;
+
+c('fmMain->btn_run')->loadFromBmp( c("fmEdit->spButton1")->picture );

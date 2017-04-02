@@ -1,0 +1,80 @@
+a:1:{s:5:"form1";a:14:{s:8:"--fmedit";a:2:{s:6:"onshow";s:14:"
+
+openUrl();";s:8:"oncreate";s:40:"
+$self->w = 1024 + 15;
+$self->h = 768;";}s:5:"e_url";a:1:{s:9:"onkeydown";s:45:"
+if( $key == VK_RETURN ){
+    openUrl();
+}";}s:4:"b_go";a:1:{s:7:"onclick";s:12:"
+openUrl();";}s:7:"b_right";a:1:{s:7:"onclick";s:30:"
+c("chromium1")->goForward();";}s:6:"b_left";a:1:{s:7:"onclick";s:27:"
+c("chromium1")->goBack();";}s:7:"openurl";a:1:{s:9:"onexecute";s:43:"
+
+c("chromium1")->url = c("e_url")->text;";}s:6:"b_stop";a:1:{s:7:"onclick";s:29:"
+c("chromium1")->stopLoad();";}s:5:"panel";N;s:6:"tipurl";N;s:9:"chromium1";a:10:{s:11:"onloadstart";s:68:"
+c("tipUrl")->caption = "Loading...";
+c("b_stop")->enabled = true;";s:9:"onloadend";s:178:"
+c("tipUrl")->caption = "Done.";
+
+c("b_left")->enabled = c("chromium1")->canGoBack();
+c("b_right")->enabled = c("chromium1")->canGoForward();
+c("b_stop")->enabled = false;
+";s:15:"onaddresschange";s:112:"
+
+if( strpos($url, 'file://') === false )
+c("e_url")->text = iconv('utf-8', 'windows-1251', urldecode($url));";s:13:"ontitlechange";s:49:"
+c("Form1")->caption = $title . " - My Browser";";s:13:"onbeforepopup";s:58:"
+c("e_url")->text = $url;
+openUrl();
+$continue = false;";s:14:"onbeforebrowse";s:38:"
+c("tipUrl")->caption = "Connect...";";s:11:"onloaderror";s:191:"
+
+c("chromium1")->html = '<h1>Ошибка загрузки</h1>'.
+  '<div>Невозможно загрузить url "<a><b>' . $failedUrl . '</b></a>"</div>'.
+  '<b>Код ошибки:</b>' . $errorCode;
+
+$continue = false;";s:20:"ongetdownloadhandler";s:19:"
+pre( $fileName );";s:17:"onchromiumlibload";s:1321:"// это событие выполняется перед загрузкой dll библиотеки Chromium
+// только перед загрузкой мы можем задать опции нашим браузерам
+
+$cachePath = DOC_ROOT . '/cache/'; // если не указать, кеш не будет сохраняться на диск
+$userAgent = 'My Browser 1.0';
+$version   = '1.0';
+$locale    = '';
+$logFile   = '';
+$extraPluginPath = ''; // путь к папке с плагинами, как оно работает, пока загадка
+$localeStorageQuote = 5 * 1024 * 1024; // bytes // во всех браузерах это ограничение = 5 МБ
+$sessionStorageQuota = 0; // no limit, 0 - без лимита
+$jsFlags = 0;
+$autoDetectProxy = true;
+
+// set setting for all Chromium in App
+chromium_settings(
+        $cachePath,
+        $userAgent,
+        $version,
+        $locale,
+        $logFile,
+        $extraPluginPath,
+        $localeStorageQuote,
+        $sessionStorageQuota,
+        $jsFlags,
+        $autoDetectProxy
+);
+
+
+// set filter for PHP.call() js method
+/*
+    здесь можно задать фильтр для вызова разрешенных php функций из JavaScript
+    на страницах веб-браузера. Вызов php функций из js далается так:
+    
+    var result = PHP.call('myFunction1', arg1, arg2, arg3 ...);
+    
+    P.S. В целях безопастности, тщательно проверяйте свои разрешенные функции
+*/
+chromium_allowedcall(array('myFunction1', 'myFunction2', 'myClass::myMethod1'));";s:12:"onbeforemenu";s:52:"
+c("popupMenu")->popup($x, $y);
+$continue = false;";}s:9:"popupmenu";N;s:7:"it_copy";a:1:{s:9:"onexecute";s:25:"
+c("chromium1")->copy();";}s:8:"it_paste";a:1:{s:9:"onexecute";s:26:"
+c("chromium1")->paste();";}s:8:"it_print";a:1:{s:9:"onexecute";s:30:"
+c("chromium1")->showPrint();";}}}

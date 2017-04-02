@@ -1,0 +1,38 @@
+a:1:{s:5:"form1";a:5:{s:8:"--fmedit";a:1:{s:6:"onshow";s:36:"setTimeout(50,'WinTaskbarCreate()');";}s:9:"combobox1";a:1:{s:8:"onselect";s:352:"global $Taskbar;
+if($self->itemIndex <> -1 or $Taskbar->IsCreate())
+    $Taskbar->ProgressStateText = $self->items->selected;
+
+c("Form1")->caption = $Taskbar->Position;
+
+
+if(($Taskbar->ProgressState == TBPF_NOPROGRESS) or ($Taskbar->ProgressState == TBPF_INDETERMINATE)) {
+    c("button1")->enabled = true;
+    c("button2")->enabled = true;
+}";}s:7:"button1";a:1:{s:7:"onclick";s:278:"global $Taskbar;
+
+if($Taskbar->position > 0) {
+    $Taskbar->Position -= 25;
+    
+    c("button2")->enabled = true;
+}
+
+$self->enabled = $Taskbar->position > 0;
+
+c("Form1")->caption = $Taskbar->Position;
+
+c("combobox1")->items->selected = $Taskbar->ProgressStateText;";}s:7:"button2";a:1:{s:7:"onclick";s:318:"global $Taskbar;
+
+if($Taskbar->position < $Taskbar->MaxPosition) {
+    $Taskbar->Position += 25;
+    
+    c("button1")->enabled = true;
+}
+
+$self->enabled = $Taskbar->position < $Taskbar->MaxPosition;
+
+c("Form1")->caption = $Taskbar->Position;
+
+c("combobox1")->items->selected = $Taskbar->ProgressStateText;";}s:5:"edit1";a:1:{s:8:"onchange";s:172:"global $Taskbar;
+$Taskbar->MaxPosition = $self->text;
+c("button1")->enabled = $Taskbar->position > 0;
+c("button2")->enabled = $Taskbar->position < $Taskbar->MaxPosition;";}}}
