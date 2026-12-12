@@ -13,6 +13,12 @@ DevelStudio AE combines a visual form designer, UI components, PHP event handler
 
 ![DevelStudio AE form designer](docs/screenshots/beta-4/form-designer.png)
 
+## Continuing development
+
+DevelStudio AE is continued by **[DevelStudio XL](https://github.com/everysoftware/develstudio-xl)**. The Beta 4 distribution already includes `logo.png` and an About dialog using the XL name, documenting the transition to the next build.
+
+According to the author's records, **AE Beta 4 had been downloaded 3,239 times by August 19, 2021**, the release date of XL Beta 4.
+
 ## Features
 
 - Visual form designer with component properties and events.
@@ -51,7 +57,7 @@ Original DevelStudio and SoulEngine: **Dmitry Gennadyevich Zaytsev (Зайцев
 
 ## Community
 
-[DevelStudio AE distribution community](https://vk.ru/develstudio_xl).
+[Current Every Software community on Telegram](https://t.me/evsoft) · [Former distribution group on VK](https://vk.ru/develstudio_xl).
 
 ## Encodings and repository contents
 

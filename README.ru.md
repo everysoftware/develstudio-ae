@@ -13,6 +13,12 @@ DevelStudio AE объединяет конструктор форм, компо�
 
 ![DevelStudio AE form designer](docs/screenshots/beta-4/form-designer.png)
 
+## Продолжение разработки
+
+Продолжение DevelStudio AE - **[DevelStudio XL](https://github.com/everysoftware/develstudio-xl)**. В дистрибутиве Beta 4 уже находятся `logo.png` и обновлённое окно «О программе» с названием XL, отражающие переход к следующей сборке.
+
+По данным автора, к **19 августа 2021 года**, дате выхода XL Beta 4, **AE Beta 4 скачали 3239 раз**.
+
 ## Возможности
 
 - Визуальный конструктор форм, свойства и события компонентов.
@@ -51,7 +57,7 @@ Alpha, Beta 1-3 и Beta 4 - три разные основы сборки. Alpha
 
 ## Сообщество
 
-[Группа распространения DevelStudio AE](https://vk.ru/develstudio_xl).
+[Новое сообщество Every Software в Telegram](https://t.me/evsoft) · [Архивная группа распространения во «ВКонтакте»](https://vk.ru/develstudio_xl).
 
 ## Кодировки и содержимое
 
