@@ -1,0 +1,2354 @@
+CHANGELOG.md
+  s_c2357eac294ffa::t_dbd6a45dd88135 9,15-247
+  s_c2357eac294ffa::t_6f4eda19bfadc4 248
+README.ru.md
+  s_c2357eac294ffa::t_dbd6a45dd88135 1-72
+.gitattributes
+  s_c2357eac294ffa::t_f35b31b34b542c 1-283
+.gitignore
+  s_c2357eac294ffa::t_93c9be14384257 1-3
+README.md
+  s_c2357eac294ffa::t_ecf0142e9ea8b8 1,3-8,10,12,14,16,18-24,26,28-32,34,36,38-72
+classes/1.php
+  s_c2357eac294ffa::t_5ce43c2d611cc0 1-12
+classes/Crup.php
+  s_c2357eac294ffa::t_4fa72c92ec9cdb 1-188
+classes/Decompiler_class_fix.php
+  s_c2357eac294ffa::t_578939cdc14acc 1-3352
+classes/Encryption.php
+  s_c2357eac294ffa::t_78522d7905a510 1-41
+classes/GetIP.php
+  s_c2357eac294ffa::t_616be04e25b372 1-8
+classes/KS_funcs.php
+  s_c2357eac294ffa::t_110b1adafb8c73 1-252
+classes/ModExemod.php
+  s_c2357eac294ffa::t_c6ef5b2f1d3d1c 1-69
+classes/MyCalc.php
+  s_c2357eac294ffa::t_e4d40804e527cf 1-177
+classes/Nyashik_exemod.php
+  s_c2357eac294ffa::t_6b1cba626c6035 1-87
+classes/PakArchive.php
+  s_c2357eac294ffa::t_2f61369b5665c5 1-216
+classes/PowerAPI.php
+  s_c2357eac294ffa::t_d10ec596bfdf5e 1-50
+classes/QCLICESS.php
+  s_c2357eac294ffa::t_020fb08f61242b 1-52
+classes/RuTo.php
+  s_c2357eac294ffa::t_de33fd1806ca77 1
+classes/Search_Text.php
+  s_c2357eac294ffa::t_5e0e24e1de607e 1-34
+classes/SkinCrafter.php
+  s_c2357eac294ffa::t_79c86a052d002a 1-188
+classes/Slider3dItem.php
+  s_c2357eac294ffa::t_7fe77e66b0e2d0 1-277
+classes/SynTactics.php
+  s_c2357eac294ffa::t_e57c41fcd4004d 1-244
+classes/TObfuscator.php
+  s_c2357eac294ffa::t_5ea2baa0de2190 1-139
+classes/TResizer.php
+  s_c2357eac294ffa::t_d1740b8c598d6e 1-82
+classes/TVK/VK.php
+  s_c2357eac294ffa::t_e56a288489e63e 1-84
+classes/ThemeAPI.php
+  s_c2357eac294ffa::t_d35e87f2ed7655 1-58
+classes/ThemeProgress.php
+  s_c2357eac294ffa::t_ccc0edcd136734 1-12
+classes/Thread.php
+  s_c2357eac294ffa::t_2dd7617c59b91b 1-98
+classes/V8JS.php
+  s_c2357eac294ffa::t_0d4a009dfe8584 1-10
+classes/VK.php
+  s_c2357eac294ffa::t_051916398e3efd 1-538
+classes/WinAPP-pusk.php
+  s_c2357eac294ffa::t_d4b28d9a8345a5 1-34
+classes/WinHwd.php
+  s_c2357eac294ffa::t_9116f7e0d7c4a7 1-33
+classes/YandexphpAPI.php
+  s_c2357eac294ffa::t_89de75a348fd70 1-69
+classes/addMotion_mouse.php
+  s_c2357eac294ffa::t_db91f19a20df41 1-52
+classes/base32.php
+  s_c2357eac294ffa::t_4a30d7b1775e18 1-82
+classes/bass.lib.php
+  s_c2357eac294ffa::t_ad9f09976642ac 1-958
+classes/bloader.php
+  s_c2357eac294ffa::t_f09b52896b941c 1-39
+classes/class_swap.php
+  s_c2357eac294ffa::t_c25c4e3796e723 1-200
+classes/class_winapi.php
+  s_c2357eac294ffa::t_036b972dabdea8 1-336
+classes/compiler_csharp.php
+  s_c2357eac294ffa::t_0d6324baa279a3 1-19
+classes/exemod.php
+  s_c2357eac294ffa::t_9068fba46e185c 1-58
+classes/exemod_decompiler.php
+  s_c2357eac294ffa::t_1ff8e91bedd0c7 1-54
+classes/img2ico.php
+  s_c2357eac294ffa::t_a7a52462c4cb54 1-264
+classes/libmail.php
+  s_c2357eac294ffa::t_9b4cccf0fc744f 1-1347
+classes/main.php
+  s_c2357eac294ffa::t_8a212678364702 1-95
+classes/memory.php
+  s_c2357eac294ffa::t_2bbc71ad11b183 1-470
+classes/metacode.php
+  s_c2357eac294ffa::t_512d708c438fc9 1-76
+classes/music.php
+  s_c2357eac294ffa::t_81cd0323da9192 1-74
+classes/myExemod.php
+  s_c2357eac294ffa::t_f48bf0f17dda23 1-34
+classes/mycrypt.php
+  s_c2357eac294ffa::t_7c8a498b641bbf 1-28
+classes/number.php
+  s_c2357eac294ffa::t_de981957aa370b 1-85
+classes/obf.php
+  s_c2357eac294ffa::t_255f58031f3a01 1-1896
+classes/other.php
+  s_c2357eac294ffa::t_5691d8c3b70644 1-43
+classes/parser_classes.php
+  s_c2357eac294ffa::t_cb93d9ea0ae48a 1-48
+classes/php_TWinTaskbar.php
+  s_c2357eac294ffa::t_55bcbd8c6550c7 1-286
+classes/php_obfuscator.php
+  s_c2357eac294ffa::t_8ceb7f76f93f36 1-312
+classes/php_serial.class.php
+  s_c2357eac294ffa::t_5fee703ff54f44 1-584
+classes/process.php
+  s_c2357eac294ffa::t_70aa7cc8080680 1-94
+classes/resizer.php
+  s_c2357eac294ffa::t_c85128caf50763 1-81
+classes/sockets.php
+  s_c2357eac294ffa::t_6bd65af03cde2d 1-80
+classes/strend.php
+  s_c2357eac294ffa::t_78ccf0743f44f3 1-9
+classes/t_class.php
+  s_c2357eac294ffa::t_87839f204e5b40 1-110
+classes/tgdb.php
+  s_c2357eac294ffa::t_bd4b3ecc08ef6f 1-46
+classes/users_class.php
+  s_c2357eac294ffa::t_d1ffaa62707578 1-73
+classes/video.php
+  s_c2357eac294ffa::t_973fb3d03217de 1-44
+classes/windows.php
+  s_c2357eac294ffa::t_19a921b3c72a25 1-299
+classes/wnidow.php
+  s_c2357eac294ffa::t_9d7b581727796d 1-300
+core/c_php.ini
+  s_c2357eac294ffa::t_101e5d1e4f6117 1-265
+core/config.php
+  s_c2357eac294ffa::t_5208cbe23ff456 1-92
+core/debug/bytecode.php
+  s_c2357eac294ffa::t_0f70a58705ec1c 1-67
+core/debug/debugclass.php
+  s_c2357eac294ffa::t_91d3a683b10f6b 1-52
+core/debug/errors.php
+  s_c2357eac294ffa::t_7332248c7ae973 1-237
+core/design/dfmparser.php
+  s_c2357eac294ffa::t_84fa7a086cbfc8 1-12
+core/design/propcomponents.php
+  s_c2357eac294ffa::t_1a9c3a54f4ab93 1-388
+core/design/sizecontrol.php
+  s_c2357eac294ffa::t_6f4be1c8304357 1-147
+core/design/synedit.php
+  s_c2357eac294ffa::t_1a06c7f1f7071a 1-279
+core/files/file.php
+  s_c2357eac294ffa::t_0ff1263fd711b4 1-231
+core/files/ini.php
+  s_c2357eac294ffa::t_8ff452541e2b82 1-409
+core/files/ini_ex.php
+  s_c2357eac294ffa::t_61333fd3079270 1-111
+core/include.php
+  s_c2357eac294ffa::t_122f95a678d538 1-91
+core/inits.php
+  s_c2357eac294ffa::t_526b8e768ad4b9 1-7
+core/main/additional.php
+  s_c2357eac294ffa::t_e68e3901936cbe 1-1073
+core/main/buttons.php
+  s_c2357eac294ffa::t_b9221758ce3ddc 1-129
+core/main/classes.php
+  s_c2357eac294ffa::t_9290f382e0298a 1-339
+core/main/constant.php
+  s_c2357eac294ffa::t_efd7373bbae44d 1-51
+core/main/dfmreader.php
+  s_c2357eac294ffa::t_7f61520deaaa68 1-159
+core/main/dialogs.php
+  s_c2357eac294ffa::t_c3c627ada344dd 1-238
+core/main/forms.php
+  s_c2357eac294ffa::t_32bf52dba9d068 1-283
+core/main/graphics.php
+  s_c2357eac294ffa::t_fb659a0b086611 1-666
+core/main/grids.php
+  s_c2357eac294ffa::t_9fd7f05f2aa872 1-317
+core/main/imagelist.php
+  s_c2357eac294ffa::t_8f356a704e7816 1-97
+core/main/keyboard.php
+  s_c2357eac294ffa::t_ab83740b019198 1-79
+core/main/localization.php
+  s_c2357eac294ffa::t_6c5df130f0e4dc 1-241
+core/main/menus.php
+  s_c2357eac294ffa::t_528d177c7ce464 1-258
+core/main/messages.php
+  s_c2357eac294ffa::t_835accef797d5b 1-333
+core/main/objects.php
+  s_c2357eac294ffa::t_67da991b732360 1-1049
+core/main/objects_2.php
+  s_c2357eac294ffa::t_8cfd55719c2f25 1-1028
+core/main/osapi.php
+  s_c2357eac294ffa::t_e3f892ee6e0fdb 1-295
+core/main/registry.php
+  s_c2357eac294ffa::t_b4787eda9a4ff5 1-129
+core/main/standart.php
+  s_c2357eac294ffa::t_f2e6a1f507125d 1-415
+core/main/threading.php
+  s_c2357eac294ffa::t_7ec81a68b2495d 1-294
+core/main/timing.php
+  s_c2357eac294ffa::t_3d1a0b4a0c283e 1-304
+core/main/utils.php
+  s_c2357eac294ffa::t_f746baa095dcc7 1-249
+core/main/web.php
+  s_c2357eac294ffa::t_80105e57f89fd3 1-252
+core/php.ini
+  s_c2357eac294ffa::t_8f29879790b2d8 1-938
+demos/Blitz3DSample/Form1.dfm
+  s_c2357eac294ffa::t_14e7abe2284312 1-59
+demos/Blitz3DSample/Project.cfg
+  s_c2357eac294ffa::t_25200f7cda5dcd 1
+demos/Blitz3DSample/Project.events
+  s_c2357eac294ffa::t_cb019df037efda 1-51
+demos/Blitz3DSample/Project.inf
+  s_c2357eac294ffa::t_9c452785a67b13 1
+demos/Blitz3DSample/Project.msppr
+  s_c2357eac294ffa::t_2e3cc982386fc2 1
+demos/Blitz3DSample/debug/form1.button5.OnClick.php
+  s_c2357eac294ffa::t_840e0d12f2fb51 1-31
+demos/Blitz3DSample/debug/form1.timer1.OnTimer.php
+  s_c2357eac294ffa::t_92642bec76ed7b 1-21
+demos/Blitz3DSample/php.ini
+  s_c2357eac294ffa::t_9c1d488b9b928c 1-266
+demos/Blitz3DSample/scripts/d3d.php
+  s_c2357eac294ffa::t_a4fedd0cebbb47 1-666
+demos/Taskbar/Form1.dfm
+  s_c2357eac294ffa::t_9225fb93869700 1-145
+demos/Taskbar/debug/form1.OnShow.php
+  s_c2357eac294ffa::t_85d93dad9a1817 1
+demos/Taskbar/debug/form1.button1.OnClick.php
+  s_c2357eac294ffa::t_0e5eed854f977d 1-13
+demos/Taskbar/debug/form1.button2.OnClick.php
+  s_c2357eac294ffa::t_fb226f8a498593 1-13
+demos/Taskbar/debug/form1.combobox1.OnSelect.php
+  s_c2357eac294ffa::t_83bcdcecd3ad1a 1-11
+demos/Taskbar/php.ini
+  s_c2357eac294ffa::t_485f0398462979 1-266
+demos/Taskbar/project.cfg
+  s_c2357eac294ffa::t_e63e1aefb3d5ba 1
+demos/Taskbar/project.events
+  s_c2357eac294ffa::t_209a8a2e835928 1-38
+demos/Taskbar/project.inf
+  s_c2357eac294ffa::t_210366611470bd 1
+demos/Taskbar/project.msppr
+  s_c2357eac294ffa::t_41b134ce8dda04 1
+demos/Taskbar/scripts/ScrollBar.php
+  s_c2357eac294ffa::t_f2fb1c7e98c1d7 1-60
+demos/Ultimate3DEngine/Form1.dfm
+  s_c2357eac294ffa::t_696b2ed1a00e87 1-112
+demos/Ultimate3DEngine/Project.cfg
+  s_c2357eac294ffa::t_6e0a712380a676 1
+demos/Ultimate3DEngine/Project.events
+  s_c2357eac294ffa::t_6bbf5b22a9e3d4 1-131
+demos/Ultimate3DEngine/Project.inf
+  s_c2357eac294ffa::t_fdda98c74921e5 1
+demos/Ultimate3DEngine/Project.msppr
+  s_c2357eac294ffa::t_ff2af44da6c510 1
+demos/Ultimate3DEngine/U3D_class.php
+  s_c2357eac294ffa::t_917a489f81db15 1-746
+demos/Ultimate3DEngine/php.ini
+  s_c2357eac294ffa::t_78aa1643b047ea 1-266
+demos/Ultimate3DEngine/scripts/U3D_class.php
+  s_c2357eac294ffa::t_fc0033565337fc 1-731
+"demos/Xors3D Examples/animtex - анимированная текстура/Form1.dfm"
+  s_c2357eac294ffa::t_675a8f05834a03 1-154
+"demos/Xors3D Examples/animtex - анимированная текстура/animtex/Form1.dfm"
+  s_c2357eac294ffa::t_fe2fa7efd69920 1-154
+"demos/Xors3D Examples/animtex - анимированная текстура/animtex/project.cfg"
+  s_c2357eac294ffa::t_f1745a8ded39e3 1
+"demos/Xors3D Examples/animtex - анимированная текстура/animtex/project.events"
+  s_c2357eac294ffa::t_3a65366f250354 1-75
+"demos/Xors3D Examples/animtex - анимированная текстура/animtex/project.inf"
+  s_c2357eac294ffa::t_a5da9717d1875b 1
+"demos/Xors3D Examples/animtex - анимированная текстура/animtex/project.msppr"
+  s_c2357eac294ffa::t_d4c767318c8074 1
+"demos/Xors3D Examples/animtex - анимированная текстура/debug/form1.game.OnTimer.php"
+  s_c2357eac294ffa::t_4d927b804480b4 1-39
+"demos/Xors3D Examples/animtex - анимированная текстура/debug/form1.start.OnTimer.php"
+  s_c2357eac294ffa::t_a6c3ad043afd0d 1-27
+"demos/Xors3D Examples/animtex - анимированная текстура/php.ini"
+  s_c2357eac294ffa::t_5131bb8c12f450 1-266
+"demos/Xors3D Examples/animtex - анимированная текстура/project.cfg"
+  s_c2357eac294ffa::t_37709bc067f44a 1
+"demos/Xors3D Examples/animtex - анимированная текстура/project.events"
+  s_c2357eac294ffa::t_4fca3033c8e6d1 1-75
+"demos/Xors3D Examples/animtex - анимированная текстура/project.inf"
+  s_c2357eac294ffa::t_fadfee2aa6079d 1
+"demos/Xors3D Examples/animtex - анимированная текстура/project.msppr"
+  s_c2357eac294ffa::t_027daa2d844e37 1
+"demos/Xors3D Examples/army - армия/Form1.dfm"
+  s_c2357eac294ffa::t_5b1b5824a39e33 1-87
+"demos/Xors3D Examples/army - армия/army/Form1.dfm"
+  s_c2357eac294ffa::t_ea1a9a28f60f1d 1-87
+"demos/Xors3D Examples/army - армия/army/data/skinning.fx"
+  s_c2357eac294ffa::t_462e41e197909f 1-100
+"demos/Xors3D Examples/army - армия/army/project.cfg"
+  s_c2357eac294ffa::t_4efe0f94e1b252 1
+"demos/Xors3D Examples/army - армия/army/project.events"
+  s_c2357eac294ffa::t_0a31b578e8d538 1-162
+"demos/Xors3D Examples/army - армия/army/project.inf"
+  s_c2357eac294ffa::t_8232f81fb5e69c 1
+"demos/Xors3D Examples/army - армия/army/project.msppr"
+  s_c2357eac294ffa::t_67b2e4583e81d2 1
+"demos/Xors3D Examples/army - армия/data/skinning.fx"
+  s_c2357eac294ffa::t_4015af1af44600 1-100
+"demos/Xors3D Examples/army - армия/project.cfg"
+  s_c2357eac294ffa::t_190dce0adf293a 1
+"demos/Xors3D Examples/army - армия/project.events"
+  s_c2357eac294ffa::t_0b821cf3cd5eac 1-162
+"demos/Xors3D Examples/army - армия/project.inf"
+  s_c2357eac294ffa::t_4f132ad6ba728a 1
+"demos/Xors3D Examples/army - армия/project.msppr"
+  s_c2357eac294ffa::t_a0a9d3aba5a981 1
+"demos/Xors3D Examples/bloom - свечение/Form1.dfm"
+  s_c2357eac294ffa::t_160eefb65eb9cc 1-89
+"demos/Xors3D Examples/bloom - свечение/bloom/Form1.dfm"
+  s_c2357eac294ffa::t_c80eb3fa5c8b28 1-89
+"demos/Xors3D Examples/bloom - свечение/bloom/data/Bloom.fx"
+  s_c2357eac294ffa::t_de6ab9b05f27b4 1-192
+"demos/Xors3D Examples/bloom - свечение/bloom/project.cfg"
+  s_c2357eac294ffa::t_ef0d32954b704c 1
+"demos/Xors3D Examples/bloom - свечение/bloom/project.events"
+  s_c2357eac294ffa::t_a1639646776755 1-196
+"demos/Xors3D Examples/bloom - свечение/bloom/project.inf"
+  s_c2357eac294ffa::t_493488ffdc0337 1
+"demos/Xors3D Examples/bloom - свечение/bloom/project.msppr"
+  s_c2357eac294ffa::t_89bef119691791 1
+"demos/Xors3D Examples/bloom - свечение/data/Bloom.fx"
+  s_c2357eac294ffa::t_e7699471c347b7 1-192
+"demos/Xors3D Examples/bloom - свечение/project.cfg"
+  s_c2357eac294ffa::t_a6a196f09395bd 1
+"demos/Xors3D Examples/bloom - свечение/project.events"
+  s_c2357eac294ffa::t_daaa5234279dc4 1-196
+"demos/Xors3D Examples/bloom - свечение/project.inf"
+  s_c2357eac294ffa::t_4709e5bce039e0 1
+"demos/Xors3D Examples/bloom - свечение/project.msppr"
+  s_c2357eac294ffa::t_549dbd5f27521f 1
+"demos/Xors3D Examples/editor - 3D редактор/Form1.dfm"
+  s_c2357eac294ffa::t_3c913a301c5d57 1-89
+"demos/Xors3D Examples/editor - 3D редактор/debug/form1.game.OnTimer.php"
+  s_c2357eac294ffa::t_f044731a53023c 1-176
+"demos/Xors3D Examples/editor - 3D редактор/debug/form1.start.OnTimer.php"
+  s_c2357eac294ffa::t_e388627989e8d6 1-63
+"demos/Xors3D Examples/editor - 3D редактор/php.ini"
+  s_c2357eac294ffa::t_614430975218b5 1-266
+"demos/Xors3D Examples/editor - 3D редактор/project.cfg"
+  s_c2357eac294ffa::t_5af49057d145ba 1
+"demos/Xors3D Examples/editor - 3D редактор/project.events"
+  s_c2357eac294ffa::t_1fcad9da39ce74 1-238
+"demos/Xors3D Examples/editor - 3D редактор/project.inf"
+  s_c2357eac294ffa::t_76d81ef14250b4 1
+"demos/Xors3D Examples/editor - 3D редактор/project.msppr"
+  s_c2357eac294ffa::t_caea5387edded7 1
+"demos/Видео в DS/Form1.dfm"
+  s_c2357eac294ffa::t_5505fd02022d51 1-191
+"demos/Видео в DS/debug/form1.OnResize.php"
+  s_c2357eac294ffa::t_3cec71a3436d83 1-6
+"demos/Видео в DS/debug/form1.OnShow.php"
+  s_c2357eac294ffa::t_12722c27b2442a 1
+"demos/Видео в DS/debug/form1.button1.OnClick.php"
+  s_c2357eac294ffa::t_7170efbfca53a8 1-7
+"demos/Видео в DS/debug/form1.button2.OnClick.php"
+  s_c2357eac294ffa::t_40a76479cb1b91 1-4
+"demos/Видео в DS/debug/form1.button4.OnClick.php"
+  s_c2357eac294ffa::t_178792049a83be 1-5
+"demos/Видео в DS/php.ini"
+  s_c2357eac294ffa::t_4d4ab2085b0d64 1-265
+"demos/Видео в DS/project.cfg"
+  s_c2357eac294ffa::t_8e86f0ebd02ec1 1
+"demos/Видео в DS/project.events"
+  s_c2357eac294ffa::t_78c7756882922b 1-22
+"demos/Видео в DS/project.inf"
+  s_c2357eac294ffa::t_6be13006dd44cf 1
+"demos/Видео в DS/project.msppr"
+  s_c2357eac294ffa::t_f642b64083d945 1
+"demos/Видео в DS/scripts/video.php"
+  s_c2357eac294ffa::t_dcb977e50e9ac0 1-71
+demos/Мультиязычность/Form1.dfm
+  s_c2357eac294ffa::t_83c9c0e8ae7b48 1-194
+demos/Мультиязычность/Project.cfg
+  s_c2357eac294ffa::t_a5ec024d5a4314 1
+demos/Мультиязычность/Project.events
+  s_c2357eac294ffa::t_f2be73b8b76aa7 1-57
+demos/Мультиязычность/Project.inf
+  s_c2357eac294ffa::t_70f162cc190f77 1
+demos/Мультиязычность/Project.msppr
+  s_c2357eac294ffa::t_9cc54e64f8617c 1
+demos/Мультиязычность/config.ini
+  s_c2357eac294ffa::t_0a17cff244ea0f 1-3
+demos/Мультиязычность/debug/form1.button1.OnClick.php
+  s_c2357eac294ffa::t_5ff9182e705a30 1-11
+demos/Мультиязычность/debug/form1.loadapp.onexecute.php
+  s_c2357eac294ffa::t_54ca048fbdfbfa 1-17
+demos/Мультиязычность/debug/form1.oncreate.php
+  s_c2357eac294ffa::t_c08522f3716858 1-2
+demos/Мультиязычность/lang/en.xml
+  s_c2357eac294ffa::t_5ce39c5c1f3bd0 1-29
+demos/Мультиязычность/lang/ru.xml
+  s_c2357eac294ffa::t_986fcb1e142e3d 1-29
+demos/Мультиязычность/php.ini
+  s_c2357eac294ffa::t_d6776b7d0f8da9 1-265
+"demos/Простой Браузер/Form1.dfm"
+  s_c2357eac294ffa::t_fda6d3fb72b7c1 1-341
+"demos/Простой Браузер/cache/f_000002"
+  s_c2357eac294ffa::t_5003a72f4b8799 1-58
+"demos/Простой Браузер/debug/form1.OnShow.php"
+  s_c2357eac294ffa::t_d057dbc244d8da 1-3
+"demos/Простой Браузер/debug/form1.chromium1.OnAddressChange.php"
+  s_c2357eac294ffa::t_aed94334d3bc35 1-4
+"demos/Простой Браузер/debug/form1.chromium1.OnBeforeBrowse.php"
+  s_c2357eac294ffa::t_6ed1f0311f6a52 1-2
+"demos/Простой Браузер/debug/form1.chromium1.OnChromiumLibLoad.php"
+  s_c2357eac294ffa::t_73a03f51ea62a4 1-39
+"demos/Простой Браузер/debug/form1.chromium1.OnLoadEnd.php"
+  s_c2357eac294ffa::t_0f0bc78fc380a2 1-7
+"demos/Простой Браузер/debug/form1.chromium1.OnLoadStart.php"
+  s_c2357eac294ffa::t_74566e4df805d0 1-3
+"demos/Простой Браузер/debug/form1.chromium1.OnTitleChange.php"
+  s_c2357eac294ffa::t_f4012779782a17 1-2
+"demos/Простой Браузер/debug/form1.e_url.OnKeyDown.php"
+  s_c2357eac294ffa::t_a5f93ebc58d939 1-4
+"demos/Простой Браузер/debug/form1.oncreate.php"
+  s_c2357eac294ffa::t_4975e2656b7cd8 1-3
+"demos/Простой Браузер/debug/form1.openurl.onexecute.php"
+  s_c2357eac294ffa::t_d4b2454c61873d 1-3
+"demos/Простой Браузер/php.ini"
+  s_c2357eac294ffa::t_ce2cebf9523ff7 1-265
+"demos/Простой Браузер/project.cfg"
+  s_c2357eac294ffa::t_cf854771f97efb 1
+"demos/Простой Браузер/project.events"
+  s_c2357eac294ffa::t_c932df71397f1a 1-80
+"demos/Простой Браузер/project.inf"
+  s_c2357eac294ffa::t_95da24050f6b77 1
+"demos/Простой Браузер/project.msppr"
+  s_c2357eac294ffa::t_598813be52e2a0 1
+"demos/Работа с камерой/Main.dfm"
+  s_c2357eac294ffa::t_17f802cd1cb2a1 1-93
+"demos/Работа с камерой/debug/main.combobox1.OnSelect.php"
+  s_c2357eac294ffa::t_cfce24a50c91f3 1
+"demos/Работа с камерой/debug/main.oncreate.php"
+  s_c2357eac294ffa::t_e96b621d968d96 1
+"demos/Работа с камерой/php.ini"
+  s_c2357eac294ffa::t_25f55cb806cec2 1-266
+"demos/Работа с камерой/project.cfg"
+  s_c2357eac294ffa::t_6e5812bb1cb685 1
+"demos/Работа с камерой/project.events"
+  s_c2357eac294ffa::t_791a864f1ba0f5 1
+"demos/Работа с камерой/project.inf"
+  s_c2357eac294ffa::t_e4be441ee7cfae 1
+"demos/Работа с камерой/project.msppr"
+  s_c2357eac294ffa::t_0fecbe6fd18e71 1
+docs/runtime-files.sha256.json
+  s_c2357eac294ffa::t_be3ce5aa9c392d 1-2385
+ext/php_squall.php
+  s_c2357eac294ffa::t_dbd0da1a141b2c 1-309
+history.txt
+  s_c2357eac294ffa::t_083663e218a99a 1-472
+license.txt
+  s_c2357eac294ffa::t_5fb0b4ab8c4508 1-48
+system/blanks/form.dfm
+  s_c2357eac294ffa::t_1fe9c4222cccaf 1-39
+system/blanks/inc.php
+  s_c2357eac294ffa::t_c8110ee11f1c00 1-24
+system/design/actions/DisableTaskMng/dialog.php
+  s_c2357eac294ffa::t_14d35fa2bfc2b9 1-3
+system/design/actions/DisableTaskMng/info.php
+  s_c2357eac294ffa::t_66cd2275e19ad7 1-24
+system/design/actions/DisableTaskMng/lang/ru/messages.php
+  s_c2357eac294ffa::t_788c1aee8cfefa 1-5
+system/design/actions/MessageDlg/dialog.php
+  s_c2357eac294ffa::t_e8f2fc4984b229 1-20
+system/design/actions/MessageDlg/info.php
+  s_c2357eac294ffa::t_18d7451a6f9b38 1-22
+system/design/actions/MessageDlg/lang/ru/messages.php
+  s_c2357eac294ffa::t_59260093a8a2d9 1-11
+system/design/actions/SetupInf/dialog.php
+  s_c2357eac294ffa::t_581b2ac3f73515 1-8
+system/design/actions/SetupInf/info.php
+  s_c2357eac294ffa::t_27225eb85500d8 1-24
+system/design/actions/SetupInf/lang/ru/messages.php
+  s_c2357eac294ffa::t_4adb9b8c0a5d40 1-5
+system/design/actions/begin/info.php
+  s_c2357eac294ffa::t_0302eb7173f8cb 1-23
+system/design/actions/begin/lang/ru/messages.php
+  s_c2357eac294ffa::t_8b36433fa6084b 1-5
+system/design/actions/close/info.php
+  s_c2357eac294ffa::t_23a65e9ded0b3b 1-14
+system/design/actions/close/lang/ru/messages.php
+  s_c2357eac294ffa::t_7ce32d12de5000 1-7
+system/design/actions/collision/dialog.php
+  s_c2357eac294ffa::t_a87fce3e8b3208 1-23
+system/design/actions/collision/info.php
+  s_c2357eac294ffa::t_1e167d1515f177 1-15
+system/design/actions/collision/lang/ru/messages.php
+  s_c2357eac294ffa::t_f3c9e943bf38c5 1-10
+system/design/actions/comment/class.php
+  s_c2357eac294ffa::t_6113774494cb43 1-21
+system/design/actions/comment/dialog.php
+  s_c2357eac294ffa::t_58cae38d17c728 1-11
+system/design/actions/comment/info.php
+  s_c2357eac294ffa::t_40e54c1b264bb9 1-24
+system/design/actions/comment/lang/ru/messages.php
+  s_c2357eac294ffa::t_770bf4991d7969 1-5
+system/design/actions/create/class.php
+  s_c2357eac294ffa::t_0bacdf38c78176 1-21
+system/design/actions/create/dialog.php
+  s_c2357eac294ffa::t_4de8c8d23d7ff9 1-17
+system/design/actions/create/info.php
+  s_c2357eac294ffa::t_d1b420340353a0 1-15
+system/design/actions/create/lang/ru/messages.php
+  s_c2357eac294ffa::t_9f610e60adc0ab 1-6
+system/design/actions/data.read/dialog.php
+  s_c2357eac294ffa::t_85ef43a6dd162f 1-14
+system/design/actions/data.read/info.php
+  s_c2357eac294ffa::t_02d57951eee3f3 1-25
+system/design/actions/data.read/lang/ru/messages.php
+  s_c2357eac294ffa::t_5ce1a033383534 1-8
+system/design/actions/data.write/dialog.php
+  s_c2357eac294ffa::t_d765b2a15a647b 1-14
+system/design/actions/data.write/info.php
+  s_c2357eac294ffa::t_1100bec9d48854 1-25
+system/design/actions/data.write/lang/ru/messages.php
+  s_c2357eac294ffa::t_97f07ad2114061 1-9
+system/design/actions/delCollision/dialog.php
+  s_c2357eac294ffa::t_85036fcfc01434 1-17
+system/design/actions/delCollision/info.php
+  s_c2357eac294ffa::t_2c2368ebb4795d 1-15
+system/design/actions/delCollision/lang/ru/messages.php
+  s_c2357eac294ffa::t_77e56f1e52e1a3 1-8
+system/design/actions/dir_copy/dialog.php
+  s_c2357eac294ffa::t_76666b9b1ac822 1-16
+system/design/actions/dir_copy/info.php
+  s_c2357eac294ffa::t_838058fd5efa70 1-23
+system/design/actions/dir_copy/lang/ru/messages.php
+  s_c2357eac294ffa::t_8829a2fdbdb137 1-7
+system/design/actions/dir_create/dialog.php
+  s_c2357eac294ffa::t_0d9379e727729f 1-9
+system/design/actions/dir_create/info.php
+  s_c2357eac294ffa::t_98c4a1022ec817 1-25
+system/design/actions/dir_create/lang/ru/messages.php
+  s_c2357eac294ffa::t_e37a90ec62d085 1-6
+system/design/actions/dir_delete/dialog.php
+  s_c2357eac294ffa::t_2b17512cfa663d 1-9
+system/design/actions/dir_delete/info.php
+  s_c2357eac294ffa::t_e366083c06ac8a 1-23
+system/design/actions/dir_delete/lang/ru/messages.php
+  s_c2357eac294ffa::t_35b8795c98814d 1-6
+system/design/actions/dir_move/dialog.php
+  s_c2357eac294ffa::t_ada47f56d4c613 1-16
+system/design/actions/dir_move/info.php
+  s_c2357eac294ffa::t_e40e00bdf9582f 1-23
+system/design/actions/dir_move/lang/ru/messages.php
+  s_c2357eac294ffa::t_0a4ab38ec24832 1-7
+system/design/actions/dir_rename/dialog.php
+  s_c2357eac294ffa::t_bb1bc4a8c70195 1-16
+system/design/actions/dir_rename/info.php
+  s_c2357eac294ffa::t_3173568b206a23 1-23
+system/design/actions/dir_rename/lang/ru/messages.php
+  s_c2357eac294ffa::t_9829ce51e725dc 1-7
+system/design/actions/dir_search/dialog.php
+  s_c2357eac294ffa::t_61859593ce8a1f 1-33
+system/design/actions/dir_search/info.php
+  s_c2357eac294ffa::t_d368ebb9559624 1-23
+system/design/actions/dir_search/lang/ru/messages.php
+  s_c2357eac294ffa::t_901d1e7c241f2e 1-10
+system/design/actions/else/info.php
+  s_c2357eac294ffa::t_42857668147c6d 1-23
+system/design/actions/else/lang/ru/messages.php
+  s_c2357eac294ffa::t_fa3dc07ce228f5 1-4
+system/design/actions/end/info.php
+  s_c2357eac294ffa::t_def0f4f270148b 1-23
+system/design/actions/end/lang/ru/messages.php
+  s_c2357eac294ffa::t_6da8a64d6bd8be 1-5
+system/design/actions/execute/class.php
+  s_c2357eac294ffa::t_1c9f72b9f4f302 1-23
+system/design/actions/execute/dialog.php
+  s_c2357eac294ffa::t_0f18bd1fdd079e 1-18
+system/design/actions/execute/info.php
+  s_c2357eac294ffa::t_52a2b3f4a3ba8c 1-15
+system/design/actions/execute/lang/ru/messages.php
+  s_c2357eac294ffa::t_13d3c382c5e199 1-7
+system/design/actions/file_copy/dialog.php
+  s_c2357eac294ffa::t_5a875e67a41c01 1-15
+system/design/actions/file_copy/info.php
+  s_c2357eac294ffa::t_afd849ee5b7643 1-23
+system/design/actions/file_copy/lang/ru/messages.php
+  s_c2357eac294ffa::t_448f700a843f22 1-9
+system/design/actions/file_delete/dialog.php
+  s_c2357eac294ffa::t_d123de696b4d4b 1-9
+system/design/actions/file_delete/info.php
+  s_c2357eac294ffa::t_3d7fbc8c610cf4 1-25
+system/design/actions/file_delete/lang/ru/messages.php
+  s_c2357eac294ffa::t_02166c1f7ffa69 1-7
+system/design/actions/file_move/dialog.php
+  s_c2357eac294ffa::t_f59abdd5c3dab4 1-15
+system/design/actions/file_move/info.php
+  s_c2357eac294ffa::t_e55f22b1e44a79 1-23
+system/design/actions/file_move/lang/ru/messages.php
+  s_c2357eac294ffa::t_1d198b9daf618c 1-9
+system/design/actions/file_rename/dialog.php
+  s_c2357eac294ffa::t_632ca7c95fb119 1-15
+system/design/actions/file_rename/info.php
+  s_c2357eac294ffa::t_926e68be6563bc 1-23
+system/design/actions/file_rename/lang/ru/messages.php
+  s_c2357eac294ffa::t_4e08a9151a2f03 1-9
+system/design/actions/free/class.php
+  s_c2357eac294ffa::t_e685581629cf41 1-20
+system/design/actions/free/dialog.php
+  s_c2357eac294ffa::t_bb803450f3bdfe 1-11
+system/design/actions/free/info.php
+  s_c2357eac294ffa::t_5809926ed3bfa7 1-15
+system/design/actions/free/lang/ru/messages.php
+  s_c2357eac294ffa::t_af78f435ebd492 1-5
+system/design/actions/hide/info.php
+  s_c2357eac294ffa::t_45e75987dcae21 1-14
+system/design/actions/hide/lang/ru/messages.php
+  s_c2357eac294ffa::t_3529b5d3afd135 1-10
+system/design/actions/hideForm/dialog.php
+  s_c2357eac294ffa::t_985767b4660678 1-13
+system/design/actions/hideForm/info.php
+  s_c2357eac294ffa::t_a9460f67378807 1-24
+system/design/actions/hideForm/lang/ru/messages.php
+  s_c2357eac294ffa::t_bc1e7dc2cbeeb6 1-5
+system/design/actions/if/dialog.php
+  s_c2357eac294ffa::t_ccb40c683f3e49 1-11
+system/design/actions/if/info.php
+  s_c2357eac294ffa::t_8cdeaf546b6945 1-23
+system/design/actions/if/lang/ru/messages.php
+  s_c2357eac294ffa::t_bd067a9c3460ef 1-6
+system/design/actions/include/dialog.php
+  s_c2357eac294ffa::t_0b853eb986f28b 1-16
+system/design/actions/include/info.php
+  s_c2357eac294ffa::t_7d1e98a19361e9 1-23
+system/design/actions/include/lang/ru/messages.php
+  s_c2357eac294ffa::t_74fdf316584327 1-10
+system/design/actions/ini.deleteKey/dialog.php
+  s_c2357eac294ffa::t_a8e3f3f4eb76a6 1-15
+system/design/actions/ini.deleteKey/info.php
+  s_c2357eac294ffa::t_678c2429540b50 1-22
+system/design/actions/ini.deleteKey/lang/ru/messages.php
+  s_c2357eac294ffa::t_afb279cbb209dc 1-9
+system/design/actions/ini.deleteSection/dialog.php
+  s_c2357eac294ffa::t_d686103897cc55 1-10
+system/design/actions/ini.deleteSection/info.php
+  s_c2357eac294ffa::t_de31720b80bacd 1-22
+system/design/actions/ini.deleteSection/lang/ru/messages.php
+  s_c2357eac294ffa::t_e89e65df25b032 1-7
+system/design/actions/ini.open/dialog.php
+  s_c2357eac294ffa::t_50125d84043049 1-11
+system/design/actions/ini.open/info.php
+  s_c2357eac294ffa::t_687f211d3c13b4 1-22
+system/design/actions/ini.open/lang/ru/messages.php
+  s_c2357eac294ffa::t_f48c47b052139a 1-8
+system/design/actions/ini.read/dialog.php
+  s_c2357eac294ffa::t_66f1d91d2b9a51 1-20
+system/design/actions/ini.read/info.php
+  s_c2357eac294ffa::t_0abb96f613aac7 1-22
+system/design/actions/ini.read/lang/ru/messages.php
+  s_c2357eac294ffa::t_f8e59aefeb5201 1-12
+system/design/actions/ini.readKeys/dialog.php
+  s_c2357eac294ffa::t_3f09f60c0d1881 1-15
+system/design/actions/ini.readKeys/info.php
+  s_c2357eac294ffa::t_02c37f21ccb22b 1-22
+system/design/actions/ini.readKeys/lang/ru/messages.php
+  s_c2357eac294ffa::t_77d9886769e19e 1-9
+system/design/actions/ini.readSection/dialog.php
+  s_c2357eac294ffa::t_7bc018ff661bb3 1-10
+system/design/actions/ini.readSection/info.php
+  s_c2357eac294ffa::t_83aaa7c4a6e1a8 1-22
+system/design/actions/ini.readSection/lang/ru/messages.php
+  s_c2357eac294ffa::t_6aba314747228c 1-7
+system/design/actions/ini.write/dialog.php
+  s_c2357eac294ffa::t_da03c85e06a97a 1-20
+system/design/actions/ini.write/info.php
+  s_c2357eac294ffa::t_35c680f7fe62b7 1-22
+system/design/actions/ini.write/lang/ru/messages.php
+  s_c2357eac294ffa::t_0515aeb3a51d4e 1-12
+system/design/actions/loadForm/dialog.php
+  s_c2357eac294ffa::t_cdcb23d5218a8a 1-15
+system/design/actions/loadForm/info.php
+  s_c2357eac294ffa::t_3a7f9ffec8f108 1-20
+system/design/actions/loadForm/lang/ru/messages.php
+  s_c2357eac294ffa::t_65918a6cc28fe0 1-9
+system/design/actions/message/dialog.php
+  s_c2357eac294ffa::t_4c253448bea666 1-16
+system/design/actions/message/info.php
+  s_c2357eac294ffa::t_a2d399af245f24 1-14
+system/design/actions/message/lang/ru/messages.php
+  s_c2357eac294ffa::t_d8f746e801c5ad 1-5
+system/design/actions/objHide/class.php
+  s_c2357eac294ffa::t_6bea765ba3bac0 1-20
+system/design/actions/objHide/dialog.php
+  s_c2357eac294ffa::t_9fa82dcf32539c 1-11
+system/design/actions/objHide/info.php
+  s_c2357eac294ffa::t_713e6e074445c9 1-15
+system/design/actions/objHide/lang/ru/messages.php
+  s_c2357eac294ffa::t_d05c0e1a599d78 1-5
+system/design/actions/objShow/class.php
+  s_c2357eac294ffa::t_f556d4b22a91fb 1-20
+system/design/actions/objShow/dialog.php
+  s_c2357eac294ffa::t_5f226040c8881a 1-11
+system/design/actions/objShow/info.php
+  s_c2357eac294ffa::t_9b1ab088cbbd34 1-15
+system/design/actions/objShow/lang/ru/messages.php
+  s_c2357eac294ffa::t_145ddd9d490c9b 1-5
+system/design/actions/readRegKey/dialog.php
+  s_c2357eac294ffa::t_2a925345e2705c 1-32
+system/design/actions/readRegKey/info.php
+  s_c2357eac294ffa::t_e25529ddd10b71 1-24
+system/design/actions/readRegKey/lang/ru/messages.php
+  s_c2357eac294ffa::t_36fde28d1e2cf1 1-8
+system/design/actions/require/dialog.php
+  s_c2357eac294ffa::t_caeda5184cb274 1-19
+system/design/actions/require/info.php
+  s_c2357eac294ffa::t_d8d130a51574c6 1-34
+system/design/actions/require/lang/ru/messages.php
+  s_c2357eac294ffa::t_b2f5ce2444c983 1-10
+system/design/actions/restore/info.php
+  s_c2357eac294ffa::t_b4ae4adf11d2f7 1-14
+system/design/actions/restore/lang/ru/messages.php
+  s_c2357eac294ffa::t_5ba86503af7265 1-8
+system/design/actions/run/dialog.php
+  s_c2357eac294ffa::t_07fe3fa000de51 1-17
+system/design/actions/run/info.php
+  s_c2357eac294ffa::t_4af1fe1967bcb5 1-14
+system/design/actions/run/lang/ru/messages.php
+  s_c2357eac294ffa::t_97f8596481318c 1-8
+system/design/actions/runwith/dialog.php
+  s_c2357eac294ffa::t_82885689c3d3f2 1-18
+system/design/actions/runwith/info.php
+  s_c2357eac294ffa::t_79e54ffd314ffd 1-14
+system/design/actions/runwith/lang/ru/messages.php
+  s_c2357eac294ffa::t_45afb027b8b5aa 1-10
+system/design/actions/setDate/class.php
+  s_c2357eac294ffa::t_cc51ad92092084 1-20
+system/design/actions/setDate/dialog.php
+  s_c2357eac294ffa::t_4f3765bc1be2b2 1-11
+system/design/actions/setDate/info.php
+  s_c2357eac294ffa::t_a43392a68f3b14 1-15
+system/design/actions/setDate/lang/ru/messages.php
+  s_c2357eac294ffa::t_ea64e55752ae35 1-5
+system/design/actions/setHSpeed/dialog.php
+  s_c2357eac294ffa::t_5f230e16da21d6 1-17
+system/design/actions/setHSpeed/info.php
+  s_c2357eac294ffa::t_183c2ec5cdffb2 1-15
+system/design/actions/setHSpeed/lang/ru/messages.php
+  s_c2357eac294ffa::t_20cafd39dbdefd 1-7
+system/design/actions/setObjProp/class.php
+  s_c2357eac294ffa::t_a79efb7261f25e 1-22
+system/design/actions/setObjProp/dialog.php
+  s_c2357eac294ffa::t_a6b1a49657316c 1-18
+system/design/actions/setObjProp/info.php
+  s_c2357eac294ffa::t_caaa4ba221afbe 1-21
+system/design/actions/setObjProp/lang/ru/messages.php
+  s_c2357eac294ffa::t_04ec7a0ea9c856 1-5
+system/design/actions/setText/dialog.php
+  s_c2357eac294ffa::t_f4e279decac66d 1-18
+system/design/actions/setText/info.php
+  s_c2357eac294ffa::t_6227ab1446a7e2 1-15
+system/design/actions/setText/lang/ru/messages.php
+  s_c2357eac294ffa::t_c3d2609f75b86e 1-5
+system/design/actions/setTime/class.php
+  s_c2357eac294ffa::t_fe13b62085ec56 1-20
+system/design/actions/setTime/dialog.php
+  s_c2357eac294ffa::t_6c49cf6408b017 1-11
+system/design/actions/setTime/info.php
+  s_c2357eac294ffa::t_d741125d23643e 1-15
+system/design/actions/setTime/lang/ru/messages.php
+  s_c2357eac294ffa::t_a1bb9737f63100 1-5
+system/design/actions/setVSpeed/dialog.php
+  s_c2357eac294ffa::t_8657c758a3ad96 1-17
+system/design/actions/setVSpeed/info.php
+  s_c2357eac294ffa::t_8f357b31cc8af1 1-15
+system/design/actions/setVSpeed/lang/ru/messages.php
+  s_c2357eac294ffa::t_ea48b154cc5fc5 1-6
+system/design/actions/setVar/class.php
+  s_c2357eac294ffa::t_941f4db343dc86 1-22
+system/design/actions/setVar/dialog.php
+  s_c2357eac294ffa::t_6bc722d89b018a 1-18
+system/design/actions/setVar/info.php
+  s_c2357eac294ffa::t_a2ff3bc7ed9fbe 1-21
+system/design/actions/setVar/lang/ru/messages.php
+  s_c2357eac294ffa::t_faf71587335f93 1-5
+system/design/actions/setXYWH/dialog.php
+  s_c2357eac294ffa::t_71f1b194743d74 1-25
+system/design/actions/setXYWH/info.php
+  s_c2357eac294ffa::t_c87b38551c7a49 1-15
+system/design/actions/setXYWH/lang/ru/messages.php
+  s_c2357eac294ffa::t_087d5788efc621 1-4
+system/design/actions/showForm/dialog.php
+  s_c2357eac294ffa::t_266512f316a989 1-13
+system/design/actions/showForm/info.php
+  s_c2357eac294ffa::t_5368c269d79de3 1-24
+system/design/actions/showForm/lang/ru/messages.php
+  s_c2357eac294ffa::t_fb978bea990479 1-5
+system/design/actions/squall_open/class.php
+  s_c2357eac294ffa::t_0cf7df3ea9f7c3 1-21
+system/design/actions/squall_open/dialog.php
+  s_c2357eac294ffa::t_40839709f49fb4 1-19
+system/design/actions/squall_open/info.php
+  s_c2357eac294ffa::t_73762dca20c9a4 1-15
+system/design/actions/squall_open/lang/ru/messages.php
+  s_c2357eac294ffa::t_f8ab9068c88b11 1-6
+system/design/actions/squall_pause/class.php
+  s_c2357eac294ffa::t_8472840ccbb9f6 1-19
+system/design/actions/squall_pause/dialog.php
+  s_c2357eac294ffa::t_9c72671d6bffcb 1-12
+system/design/actions/squall_pause/info.php
+  s_c2357eac294ffa::t_abf931d872d95b 1-15
+system/design/actions/squall_pause/lang/ru/messages.php
+  s_c2357eac294ffa::t_bc4eefc0619940 1-6
+system/design/actions/squall_play/class.php
+  s_c2357eac294ffa::t_34ecd981a0a5a0 1-20
+system/design/actions/squall_play/dialog.php
+  s_c2357eac294ffa::t_60ec903cd622a2 1-12
+system/design/actions/squall_play/info.php
+  s_c2357eac294ffa::t_4f9f3a07d67b9e 1-15
+system/design/actions/squall_play/lang/ru/messages.php
+  s_c2357eac294ffa::t_0596bed17d7ad1 1-6
+system/design/actions/squall_stop/class.php
+  s_c2357eac294ffa::t_941f066d70767e 1-19
+system/design/actions/squall_stop/dialog.php
+  s_c2357eac294ffa::t_71657b4b066832 1-12
+system/design/actions/squall_stop/info.php
+  s_c2357eac294ffa::t_ad869e3f027087 1-15
+system/design/actions/squall_stop/lang/ru/messages.php
+  s_c2357eac294ffa::t_28fb67599cbeb0 1-7
+system/design/actions/title/dialog.php
+  s_c2357eac294ffa::t_5a1ed510f205e8 1-11
+system/design/actions/title/info.php
+  s_c2357eac294ffa::t_4a955ab744fc8c 1-14
+system/design/actions/title/lang/ru/messages.php
+  s_c2357eac294ffa::t_150e45c113cea9 1-8
+system/design/actions/unset/dialog.php
+  s_c2357eac294ffa::t_4ed1c9afc7f3b3 1-11
+system/design/actions/unset/info.php
+  s_c2357eac294ffa::t_2fa367ef157264 1-22
+system/design/actions/unset/lang/ru/messages.php
+  s_c2357eac294ffa::t_8a040ec5db0d90 1-6
+system/design/actions/winLocalPath/class.php
+  s_c2357eac294ffa::t_adf45ebcf4fa01 1-21
+system/design/actions/winLocalPath/dialog.php
+  s_c2357eac294ffa::t_0c941fc9db71b7 1-48
+system/design/actions/winLocalPath/info.php
+  s_c2357eac294ffa::t_ce4bdb0778e5e0 1-15
+system/design/actions/winLocalPath/lang/ru/messages.php
+  s_c2357eac294ffa::t_a7ac9b0f93d5c3 1-7
+system/design/actions/winLogoff/info.php
+  s_c2357eac294ffa::t_a04dfee9a4ac77 1-14
+system/design/actions/winLogoff/lang/ru/messages.php
+  s_c2357eac294ffa::t_ddef39bf0a4315 1-6
+system/design/actions/winRestart/info.php
+  s_c2357eac294ffa::t_9aea3fde96f0f8 1-14
+system/design/actions/winRestart/lang/ru/messages.php
+  s_c2357eac294ffa::t_1d1db6dd30185d 1-6
+system/design/actions/winShutdown/info.php
+  s_c2357eac294ffa::t_0d53163727a38d 1-14
+system/design/actions/winShutdown/lang/ru/messages.php
+  s_c2357eac294ffa::t_29cb619eac6ace 1-6
+system/design/actions/winSleep/info.php
+  s_c2357eac294ffa::t_d29e8a6da5279f 1-14
+system/design/actions/winSleep/lang/ru/messages.php
+  s_c2357eac294ffa::t_c35cdb51187393 1-6
+system/design/actions/writeRegKey/dialog.php
+  s_c2357eac294ffa::t_728e56cf28f81b 1-32
+system/design/actions/writeRegKey/info.php
+  s_c2357eac294ffa::t_148d0f2214c8c4 1-24
+system/design/actions/writeRegKey/lang/ru/messages.php
+  s_c2357eac294ffa::t_5eaffdf986ce87 1-8
+system/design/complete/classes.php
+  s_c2357eac294ffa::t_e8250bf8829bd9 1-115
+system/design/complete/funcs/class.php
+  s_c2357eac294ffa::t_365446f24d95fa 1-298
+system/design/complete/funcs/func_infos.db
+  s_c2357eac294ffa::t_ef866ba8476fd3 1
+system/design/complete/funcs/funcs.db
+  s_c2357eac294ffa::t_d7715744c7a891 1
+system/design/complete/funcs/funcs/TGroup.php
+  s_c2357eac294ffa::t_95484ead630392 1-7
+system/design/complete/funcs/funcs/alert.php
+  s_c2357eac294ffa::t_567eca241d0df4 1-8
+system/design/complete/funcs/funcs/break.php
+  s_c2357eac294ffa::t_499e3b93a7fc50 1-8
+system/design/complete/funcs/funcs/c.php
+  s_c2357eac294ffa::t_fea59afbc47c16 1-8
+system/design/complete/funcs/funcs/case.php
+  s_c2357eac294ffa::t_881735fa9e420b 1-8
+system/design/complete/funcs/funcs/check_die.php
+  s_c2357eac294ffa::t_78725f02f3f0c6 1-8
+system/design/complete/funcs/funcs/continue.php
+  s_c2357eac294ffa::t_762cad061b11d5 1-8
+system/design/complete/funcs/funcs/err_last.php
+  s_c2357eac294ffa::t_9f4cebcd9bfd36 1-8
+system/design/complete/funcs/funcs/err_msg.php
+  s_c2357eac294ffa::t_3ba30d2cb72635 1-8
+system/design/complete/funcs/funcs/err_no.php
+  s_c2357eac294ffa::t_43152cfab8522f 1-8
+system/design/complete/funcs/funcs/err_yes.php
+  s_c2357eac294ffa::t_bb2d053fe243aa 1-8
+system/design/complete/funcs/funcs/exit.php
+  s_c2357eac294ffa::t_45d7b4cdcb88c6 1-8
+system/design/complete/funcs/funcs/false.php
+  s_c2357eac294ffa::t_6ff28c24168a40 1-5
+system/design/complete/funcs/funcs/for.php
+  s_c2357eac294ffa::t_eb0f55272d2010 1-8
+system/design/complete/funcs/funcs/foreach.php
+  s_c2357eac294ffa::t_f27a264bd4dbe0 1-8
+system/design/complete/funcs/funcs/global.php
+  s_c2357eac294ffa::t_d8cb195a7a29ff 1-8
+system/design/complete/funcs/funcs/if.php
+  s_c2357eac294ffa::t_ceffae81365424 1-8
+system/design/complete/funcs/funcs/include.php
+  s_c2357eac294ffa::t_1938e98f932c70 1-7
+system/design/complete/funcs/funcs/include_once.php
+  s_c2357eac294ffa::t_cd762f798f1356 1-7
+system/design/complete/funcs/funcs/message.php
+  s_c2357eac294ffa::t_682e8111cac306 1-8
+system/design/complete/funcs/funcs/messageBox.php
+  s_c2357eac294ffa::t_4fdcb59ac63c71 1-8
+system/design/complete/funcs/funcs/msg.php
+  s_c2357eac294ffa::t_122bfe6eba5e3b 1-8
+system/design/complete/funcs/funcs/new.php
+  s_c2357eac294ffa::t_cc6fc1085c05f5 1-7
+system/design/complete/funcs/funcs/pre.php
+  s_c2357eac294ffa::t_ed622dd59c1603 1-8
+system/design/complete/funcs/funcs/require.php
+  s_c2357eac294ffa::t_0757cdc2f5ccee 1-7
+system/design/complete/funcs/funcs/require_once.php
+  s_c2357eac294ffa::t_cf0be9e6ae1e63 1-7
+system/design/complete/funcs/funcs/return.php
+  s_c2357eac294ffa::t_52d4d15e56a8b5 1-8
+system/design/complete/funcs/funcs/setThread.php
+  s_c2357eac294ffa::t_9e2d19c390a0d8 1-8
+system/design/complete/funcs/funcs/setTimeout.php
+  s_c2357eac294ffa::t_032957aa6ed753 1-8
+system/design/complete/funcs/funcs/setTimer.php
+  s_c2357eac294ffa::t_0a5a9df2b52c78 1-8
+system/design/complete/funcs/funcs/switch.php
+  s_c2357eac294ffa::t_8a0ecbb7aabe61 1-8
+system/design/complete/funcs/funcs/t.php
+  s_c2357eac294ffa::t_6c3de471c9c7c5 1-6
+system/design/complete/funcs/funcs/true.php
+  s_c2357eac294ffa::t_a96ca23013b8a6 1-5
+system/design/complete/funcs/funcs/v.php
+  s_c2357eac294ffa::t_f3afd2c0132106 1-8
+system/design/complete/funcs/funcs/while.php
+  s_c2357eac294ffa::t_04477d7b63c546 1-8
+system/design/complete/funcs/info.php
+  s_c2357eac294ffa::t_ec5f45b3e393d7 1-10
+system/design/complete/hints/class.php
+  s_c2357eac294ffa::t_0c1ca145eda439 1-62
+system/design/complete/hints/func_infos.db
+  s_c2357eac294ffa::t_fa75b71aafb87b 1
+system/design/complete/hints/funcs/TGroup.php
+  s_c2357eac294ffa::t_b61c47feef467e 1-7
+system/design/complete/hints/funcs/alert.php
+  s_c2357eac294ffa::t_0df66cb5fd1979 1-8
+system/design/complete/hints/funcs/c.php
+  s_c2357eac294ffa::t_28500036de2983 1-8
+system/design/complete/hints/funcs/case.php
+  s_c2357eac294ffa::t_e5450d65e51e52 1-8
+system/design/complete/hints/funcs/check_die.php
+  s_c2357eac294ffa::t_e3cb993a44f761 1-8
+system/design/complete/hints/funcs/err_last.php
+  s_c2357eac294ffa::t_db413e6af25262 1-8
+system/design/complete/hints/funcs/err_msg.php
+  s_c2357eac294ffa::t_31afcacc6d53b8 1-8
+system/design/complete/hints/funcs/err_no.php
+  s_c2357eac294ffa::t_b14eb91442fda2 1-8
+system/design/complete/hints/funcs/err_yes.php
+  s_c2357eac294ffa::t_e1d769c4b7cf88 1-8
+system/design/complete/hints/funcs/for.php
+  s_c2357eac294ffa::t_52857555f40c28 1-8
+system/design/complete/hints/funcs/foreach.php
+  s_c2357eac294ffa::t_eec3989efd123d 1-8
+system/design/complete/hints/funcs/include.php
+  s_c2357eac294ffa::t_6835bbe263214a 1-7
+system/design/complete/hints/funcs/include_once.php
+  s_c2357eac294ffa::t_2616ef4f54502c 1-7
+system/design/complete/hints/funcs/message.php
+  s_c2357eac294ffa::t_20eb604ff943ca 1-8
+system/design/complete/hints/funcs/messageBox.php
+  s_c2357eac294ffa::t_8397d5a3e80964 1-8
+system/design/complete/hints/funcs/msg.php
+  s_c2357eac294ffa::t_6559eb1ac285cc 1-8
+system/design/complete/hints/funcs/new.php
+  s_c2357eac294ffa::t_9dc63c4151ac1d 1-7
+system/design/complete/hints/funcs/pre.php
+  s_c2357eac294ffa::t_ca8e35391b4a54 1-8
+system/design/complete/hints/funcs/setThread.php
+  s_c2357eac294ffa::t_12c2f577651e8b 1-8
+system/design/complete/hints/funcs/setTimeout.php
+  s_c2357eac294ffa::t_862f80a64b02a3 1-8
+system/design/complete/hints/funcs/setTimer.php
+  s_c2357eac294ffa::t_e18f56aec55f12 1-8
+system/design/complete/hints/funcs/switch.php
+  s_c2357eac294ffa::t_341218a335512a 1-8
+system/design/complete/hints/funcs/t.php
+  s_c2357eac294ffa::t_da6bcfa358e967 1-6
+system/design/complete/hints/funcs/v.php
+  s_c2357eac294ffa::t_fc32a0dcd142b4 1-8
+system/design/complete/hints/funcs/while.php
+  s_c2357eac294ffa::t_1a9527dc3f83b6 1-8
+system/design/complete/hints/info.php
+  s_c2357eac294ffa::t_a98d377b1a54ad 1-11
+system/design/complete/obj_hints/class.php
+  s_c2357eac294ffa::t_dff3b215105d3c 1-52
+system/design/complete/obj_hints/info.php
+  s_c2357eac294ffa::t_a58b2a21f56b65 1-11
+system/design/complete/objects/class.php
+  s_c2357eac294ffa::t_414715207c5d33 1-53
+system/design/complete/objects/info.php
+  s_c2357eac294ffa::t_850a6679bbdd2e 1-10
+system/design/complete/props/class.php
+  s_c2357eac294ffa::t_88cc8bc1e918f6 1-202
+system/design/complete/props/info.php
+  s_c2357eac294ffa::t_d0d4590b54bc1d 1-9
+system/design/complete/static_hints/class.php
+  s_c2357eac294ffa::t_16a46b26525b45 1-48
+system/design/complete/static_hints/info.php
+  s_c2357eac294ffa::t_57d9cb4d6a0c22 1-11
+system/design/complete/static_props/class.php
+  s_c2357eac294ffa::t_798ae987455acc 1-125
+system/design/complete/static_props/info.php
+  s_c2357eac294ffa::t_ddeafb836896cd 1-9
+system/design/complete/var_hints/class.php
+  s_c2357eac294ffa::t_dc742003cb0496 1-48
+system/design/complete/var_hints/info.php
+  s_c2357eac294ffa::t_2e5e7912102fc9 1-11
+system/design/complete/var_props/class.php
+  s_c2357eac294ffa::t_3ea0eb0feea634 1-99
+system/design/complete/var_props/info.php
+  s_c2357eac294ffa::t_7049c3fbbd67f9 1-9
+system/design/complete/vars/class.php
+  s_c2357eac294ffa::t_dd8619dc767711 1-94
+system/design/complete/vars/info.php
+  s_c2357eac294ffa::t_66a3b4970f0b55 1-9
+system/design/components.php
+  s_c2357eac294ffa::t_0c1b46b2c803dc 1-123
+system/design/components/TAnButton.php
+  s_c2357eac294ffa::t_335c5b9e0fba15 1
+system/design/components/TBevel.php
+  s_c2357eac294ffa::t_b92cf315a5e438 1-15
+system/design/components/TBitBtn.php
+  s_c2357eac294ffa::t_6af23b5031503e 1-16
+system/design/components/TButton.php
+  s_c2357eac294ffa::t_ea2d119bd17441 1-15
+system/design/components/TCategoryButtons.php
+  s_c2357eac294ffa::t_36720088920791 1-12
+system/design/components/TCheckBox.php
+  s_c2357eac294ffa::t_ef5d0c9e926e98 1-13
+system/design/components/TCheckListBox.php
+  s_c2357eac294ffa::t_f9ef40676a8ff4 1-13
+system/design/components/TChromiumEx.php
+  s_c2357eac294ffa::t_17a9b160861f21 1-17
+system/design/components/TClicker.php
+  s_c2357eac294ffa::t_b36f25be04404f 1-11
+system/design/components/TColor.php
+  s_c2357eac294ffa::t_e005b6cfbf0da7 1-14
+system/design/components/TColorBox.php
+  s_c2357eac294ffa::t_09d1e145161398 1-12
+system/design/components/TColorDialogEx.php
+  s_c2357eac294ffa::t_73f6ca583b139b 1-13
+system/design/components/TComboBox.php
+  s_c2357eac294ffa::t_7544fbde8a1e44 1-12
+system/design/components/TControlBar.php
+  s_c2357eac294ffa::t_35921e9ba77eeb 1-12
+system/design/components/TDE.php
+  s_c2357eac294ffa::t_33688211249875 1-22
+system/design/components/TDataVar.php
+  s_c2357eac294ffa::t_6fae4ea733dea6 1-11
+system/design/components/TDateTimePicker.php
+  s_c2357eac294ffa::t_34263cdfb07997 1-13
+system/design/components/TDirDialog.php
+  s_c2357eac294ffa::t_7a94552aae221a 1-13
+system/design/components/TDownload.php
+  s_c2357eac294ffa::t_0097da1164c9ab 1-11
+system/design/components/TDropFiles.php
+  s_c2357eac294ffa::t_36164e145b4e91 1-13
+system/design/components/TEdit.php
+  s_c2357eac294ffa::t_10e3ec065287ad 1-12
+system/design/components/TFindDialogEx.php
+  s_c2357eac294ffa::t_efb8353403aabc 1-9
+system/design/components/TFlatButton.php
+  s_c2357eac294ffa::t_dd1a4a7d6085fe 1-15
+system/design/components/TFontDialogEx.php
+  s_c2357eac294ffa::t_a72c6fcce8db39 1-13
+system/design/components/TFormProtect.php
+  s_c2357eac294ffa::t_529a469d0bc506 1-13
+system/design/components/TFuncTimer.php
+  s_c2357eac294ffa::t_d0a5729323de1f 1-11
+system/design/components/TFunction.php
+  s_c2357eac294ffa::t_866b41aa1306e2 1-11
+system/design/components/TGoogleVoice.php
+  s_c2357eac294ffa::t_4f0eb24f793906 1-11
+system/design/components/TGroupBox.php
+  s_c2357eac294ffa::t_6de080cfa248e2 1-15
+system/design/components/THotKey.php
+  s_c2357eac294ffa::t_d8ae0e6c2336a7 1-15
+system/design/components/TIB.php
+  s_c2357eac294ffa::t_246dc98c7ba416 1-18
+system/design/components/TImageListEx.php
+  s_c2357eac294ffa::t_465b1818525dd8 1-14
+system/design/components/TLabel.php
+  s_c2357eac294ffa::t_3644b848f44f7d 1-15
+system/design/components/TLinkLabel.php
+  s_c2357eac294ffa::t_75dcec95b46b3d 1-15
+system/design/components/TListBox.php
+  s_c2357eac294ffa::t_dd8d1f88ec3889 1-13
+system/design/components/TListView.php
+  s_c2357eac294ffa::t_4421a04788b4f8 1-13
+system/design/components/TLoader.php
+  s_c2357eac294ffa::t_a554735b96ff84 1-15
+system/design/components/TLocalization.php
+  s_c2357eac294ffa::t_67a644b2db94b1 1-11
+system/design/components/TMImage.php
+  s_c2357eac294ffa::t_0b362ba8b3390a 1-15
+system/design/components/TMainMenuEx.php
+  s_c2357eac294ffa::t_1eb53917142e9c 1-15
+system/design/components/TMaskEdit.php
+  s_c2357eac294ffa::t_3823fa451f686d 1-12
+system/design/components/TMemo.php
+  s_c2357eac294ffa::t_dcd8d54bccc4fc 1-15
+system/design/components/TMonthCalendar.php
+  s_c2357eac294ffa::t_295b1ddb81b75f 1-16
+system/design/components/TMultiButton.php
+  s_c2357eac294ffa::t_337b2e9f8d36c6 1-15
+system/design/components/TMusic.php
+  s_c2357eac294ffa::t_0d4d3a5528e04d 1-13
+system/design/components/TNextInspector.php
+  s_c2357eac294ffa::t_a716280857ddcd 1-16
+system/design/components/TOpenDialogEx.php
+  s_c2357eac294ffa::t_c7712a0f199d4d 1-13
+system/design/components/TPageControl.php
+  s_c2357eac294ffa::t_6d15803cc565fc 1-15
+system/design/components/TPageSetupDialogEx.php
+  s_c2357eac294ffa::t_4d245168452664 1-9
+system/design/components/TPanel.php
+  s_c2357eac294ffa::t_5e12ea253d75e2 1-15
+system/design/components/TPopupMenuEx.php
+  s_c2357eac294ffa::t_ebd855027186ad 1-12
+system/design/components/TPrintDialogEx.php
+  s_c2357eac294ffa::t_5fdf1cad17f548 1-9
+system/design/components/TProgressBar.php
+  s_c2357eac294ffa::t_61b55b1318ff48 1-15
+system/design/components/TRadioButton.php
+  s_c2357eac294ffa::t_a4c5d76995b2c4 1-15
+system/design/components/TRadioGroup.php
+  s_c2357eac294ffa::t_0f26f9d24377ca 1-15
+system/design/components/TReplaceDialogEx.php
+  s_c2357eac294ffa::t_c89971f7686264 1-9
+system/design/components/TRichEdit.php
+  s_c2357eac294ffa::t_55c3cb18da1f6d 1-15
+system/design/components/TRunningline.php
+  s_c2357eac294ffa::t_ec0cebae4ecb25 1-15
+system/design/components/TSB.php
+  s_c2357eac294ffa::t_0732b2c1180992 1-14
+system/design/components/TSQUALLPlayer.php
+  s_c2357eac294ffa::t_4e5117e73a7e1e 1-12
+system/design/components/TSampleDialog.php
+  s_c2357eac294ffa::t_4285347dc01eee 1-12
+system/design/components/TSaveDialogEx.php
+  s_c2357eac294ffa::t_803f4e7b31ce21 1-13
+system/design/components/TScrollBar.php
+  s_c2357eac294ffa::t_164ccba43d0e7e 1-15
+system/design/components/TScrollBox.php
+  s_c2357eac294ffa::t_b067bdbac3ea86 1-15
+system/design/components/TServer.php
+  s_c2357eac294ffa::t_8c04143a36ed17 1-11
+system/design/components/TShape.php
+  s_c2357eac294ffa::t_8f0983749cfc0c 1-15
+system/design/components/TSkinManager.php
+  s_c2357eac294ffa::t_500cea9c65fe44 1-13
+system/design/components/TSkype.php
+  s_c2357eac294ffa::t_043c523a45de96 1-13
+system/design/components/TSpeedButton.php
+  s_c2357eac294ffa::t_622fee43099782 1-14
+system/design/components/TSplitter.php
+  s_c2357eac294ffa::t_ea574b3a90169e 1-12
+system/design/components/TStaticText.php
+  s_c2357eac294ffa::t_e16d0d7d540e6e 1-15
+system/design/components/TStatusBar.php
+  s_c2357eac294ffa::t_e61610bb475bd4 1-17
+system/design/components/TStringGrid.php
+  s_c2357eac294ffa::t_bd0d9d5a946003 1-13
+system/design/components/TStringGridMod.php
+  s_c2357eac294ffa::t_e1c85665d7fadc 1-13
+system/design/components/TStyledBtn.php
+  s_c2357eac294ffa::t_4aaec1823a5ab1 1-16
+system/design/components/TSwitcher.php
+  s_c2357eac294ffa::t_418150d25aafbc 1-14
+system/design/components/TSynEdit.php
+  s_c2357eac294ffa::t_e42a70c40c219f 1-15
+system/design/components/TTabControl.php
+  s_c2357eac294ffa::t_d83a19aeabdb21 1-14
+system/design/components/TTarget.php
+  s_c2357eac294ffa::t_4eb2b0998e1169 1-12
+system/design/components/TTrackBar.php
+  s_c2357eac294ffa::t_abb562aa95ae17 1-15
+system/design/components/TTrayIcon.php
+  s_c2357eac294ffa::t_3b273e8fdcf99f 1-13
+system/design/components/TTreeView.php
+  s_c2357eac294ffa::t_57697c30df45d3 1-13
+system/design/components/TUpDown.php
+  s_c2357eac294ffa::t_4eeb89e0ca42ff 1-12
+system/design/components/TVK.php
+  s_c2357eac294ffa::t_34cf2e0c93d931 1-16
+system/design/components/TVideoBox.php
+  s_c2357eac294ffa::t_db0fb708a075b3 1-15
+system/design/components/TWiFiModule.php
+  s_c2357eac294ffa::t_4087e2458da381 1-11
+system/design/components/TWinAPI.php
+  s_c2357eac294ffa::t_b4d1b87c51c320 1-11
+system/design/components/TXors3D.php
+  s_c2357eac294ffa::t_3607fd2dedb9cc 1-15
+system/design/components/dev/TImageList.php
+  s_c2357eac294ffa::t_4176a8ebd63d1b 1-14
+system/design/components/dev/TSynEdit.php
+  s_c2357eac294ffa::t_4cf830b6b23158 1-15
+system/design/components/events/SQUALL_Player.php
+  s_c2357eac294ffa::t_17105992530ad9 1-19
+system/design/components/events/TAnButton.php
+  s_c2357eac294ffa::t_bbbac0274d1bc4 1-22
+system/design/components/events/TBitBtn.php
+  s_c2357eac294ffa::t_57fd0db78793d4 1-57
+system/design/components/events/TButton.php
+  s_c2357eac294ffa::t_fa869d8e61a4cf 1-57
+system/design/components/events/TCategoryButtons.php
+  s_c2357eac294ffa::t_0d86b92d873df8 1-29
+system/design/components/events/TCheckBox.php
+  s_c2357eac294ffa::t_8c11c13947d939 1-73
+system/design/components/events/TCheckListBox.php
+  s_c2357eac294ffa::t_927e66cbf6cb22 1-67
+system/design/components/events/TChromium.php
+  s_c2357eac294ffa::t_310481915a39b7 1-13
+system/design/components/events/TChromiumEx.php
+  s_c2357eac294ffa::t_9326100f8525f7 1-103
+system/design/components/events/TColorBox.php
+  s_c2357eac294ffa::t_00d676906194b8 1-80
+system/design/components/events/TColorDialogEx.php
+  s_c2357eac294ffa::t_b4d5ec77809597 1-12
+system/design/components/events/TComboBox.php
+  s_c2357eac294ffa::t_6c9fde458aae6b 1-92
+system/design/components/events/TControlBar.php
+  s_c2357eac294ffa::t_86fc9d35e819b3 1-29
+system/design/components/events/TDataVar.php
+  s_c2357eac294ffa::t_b55243c6f6f2f5 1-20
+system/design/components/events/TDateTimePicker.php
+  s_c2357eac294ffa::t_f21aec52c504bf 1-55
+system/design/components/events/TDownload.php
+  s_c2357eac294ffa::t_296fe7fdac060f 1-26
+system/design/components/events/TDropFiles.php
+  s_c2357eac294ffa::t_d49c2fbfc7c7d1 1-11
+system/design/components/events/TEdit.php
+  s_c2357eac294ffa::t_3c4f4644507c00 1-85
+system/design/components/events/TFindDialogEx.php
+  s_c2357eac294ffa::t_be04794e5390ad 1-24
+system/design/components/events/TFlatButton.php
+  s_c2357eac294ffa::t_6c31cea3408308 1-25
+system/design/components/events/TFontDialog.php
+  s_c2357eac294ffa::t_245396547eba65 1-12
+system/design/components/events/TFontDialogEx.php
+  s_c2357eac294ffa::t_3d5cd09c32e28a 1-12
+system/design/components/events/TForm.php
+  s_c2357eac294ffa::t_4bc5990c686bb5 1-128
+system/design/components/events/TFormProtect.php
+  s_c2357eac294ffa::t_4f017f36006c09 1-17
+system/design/components/events/TFuncTimer.php
+  s_c2357eac294ffa::t_ae0cd7d4755a8c 1-12
+system/design/components/events/TFunction.php
+  s_c2357eac294ffa::t_09f5fa42440de8 1-12
+system/design/components/events/TGoogleVoice.php
+  s_c2357eac294ffa::t_a39e6c19d46098 1-7
+system/design/components/events/TGroupBox.php
+  s_c2357eac294ffa::t_327e31d2e91b48 1-49
+system/design/components/events/THotKey.php
+  s_c2357eac294ffa::t_220228d57fe0f5 1-43
+system/design/components/events/TIB.php
+  s_c2357eac294ffa::t_38699fd0fc23e5 1-54
+system/design/components/events/TLabel.php
+  s_c2357eac294ffa::t_507d87b90deb52 1-49
+system/design/components/events/TLabeledEdit.php
+  s_c2357eac294ffa::t_4b9f99e50041bd 1-85
+system/design/components/events/TLinkLabel.php
+  s_c2357eac294ffa::t_8bfff45dcad576 1-49
+system/design/components/events/TListBox.php
+  s_c2357eac294ffa::t_4d849ee5b4bee1 1-79
+system/design/components/events/TListView.php
+  s_c2357eac294ffa::t_888d2f2f845fb7 1-67
+system/design/components/events/TMImage.php
+  s_c2357eac294ffa::t_ebd9a50e7ebac7 1-51
+system/design/components/events/TMaskEdit.php
+  s_c2357eac294ffa::t_f16ee8cfd387d3 1-73
+system/design/components/events/TMemo.php
+  s_c2357eac294ffa::t_668abccf98fa0e 1-85
+system/design/components/events/TMenuItem.php
+  s_c2357eac294ffa::t_ed3254acacf478 1-12
+system/design/components/events/TMonthCalendar.php
+  s_c2357eac294ffa::t_a713aa76c8fcb5 1-56
+system/design/components/events/TMultiButton.php
+  s_c2357eac294ffa::t_5cdf13d992b19c 1-35
+system/design/components/events/TMusic.php
+  s_c2357eac294ffa::t_e905719d0d7c9a 1-9
+system/design/components/events/TOpenDialog.php
+  s_c2357eac294ffa::t_7b4c35d55fa8d7 1-12
+system/design/components/events/TOpenDialogEx.php
+  s_c2357eac294ffa::t_b2fabea4376ad7 1-12
+system/design/components/events/TPageControl.php
+  s_c2357eac294ffa::t_3afc1ec924ba82 1-49
+system/design/components/events/TPageSetupDialogEx.php
+  s_c2357eac294ffa::t_2560c423717183 1-12
+system/design/components/events/TPanel.php
+  s_c2357eac294ffa::t_d688d88fafdcf4 1-63
+system/design/components/events/TPrintDialogEx.php
+  s_c2357eac294ffa::t_beaf79e2f418d8 1-12
+system/design/components/events/TProgressBar.php
+  s_c2357eac294ffa::t_bf8ac4db2cc54e 1-38
+system/design/components/events/TRadioButton.php
+  s_c2357eac294ffa::t_adf970f5a6528b 1-84
+system/design/components/events/TRadioGroup.php
+  s_c2357eac294ffa::t_ebe76e39276892 1-11
+system/design/components/events/TReplaceDialog.php
+  s_c2357eac294ffa::t_1c3fceca044600 1-12
+system/design/components/events/TReplaceDialogEx.php
+  s_c2357eac294ffa::t_188d6f4486cc8f 1-19
+system/design/components/events/TRichEdit.php
+  s_c2357eac294ffa::t_59ab0458d7c477 1-73
+system/design/components/events/TRunningline.php
+  s_c2357eac294ffa::t_82fea3da3f4981 1-7
+system/design/components/events/TSB.php
+  s_c2357eac294ffa::t_39e90ee3987e0a 1-49
+system/design/components/events/TSQUALLPlayer.php
+  s_c2357eac294ffa::t_5394c02465bf12 1-19
+system/design/components/events/TSampleDialog.php
+  s_c2357eac294ffa::t_29081e9e71d23d 1-11
+system/design/components/events/TSaveDialog.php
+  s_c2357eac294ffa::t_6c8f26f7222690 1-12
+system/design/components/events/TSaveDialogEx.php
+  s_c2357eac294ffa::t_408bfa0b5e0faa 1-12
+system/design/components/events/TScrollBar.php
+  s_c2357eac294ffa::t_c0979e3664698c 1-49
+system/design/components/events/TScrollBox.php
+  s_c2357eac294ffa::t_9f98e18546385e 1-76
+system/design/components/events/TShape.php
+  s_c2357eac294ffa::t_4055135891f838 1-39
+system/design/components/events/TSizeCtrl.php
+  s_c2357eac294ffa::t_51c8905fbc696d 1-29
+system/design/components/events/TSpeedButton.php
+  s_c2357eac294ffa::t_098e61c19ed8c1 1-43
+system/design/components/events/TStaticText.php
+  s_c2357eac294ffa::t_0c8f64c457597f 1-49
+system/design/components/events/TStatusBar.php
+  s_c2357eac294ffa::t_44ccfff8b11760 1-73
+system/design/components/events/TStringGrid.php
+  s_c2357eac294ffa::t_57249a9666fbb4 1-67
+system/design/components/events/TStringGridMod.php
+  s_c2357eac294ffa::t_9536741e9ffd37 1-67
+system/design/components/events/TStyledBtn.php
+  s_c2357eac294ffa::t_e555fd0b93d418 1-39
+system/design/components/events/TSwitcher.php
+  s_c2357eac294ffa::t_eec3411b7435ca 1-43
+system/design/components/events/TSynEdit.php
+  s_c2357eac294ffa::t_b61458277ecdf7 1-73
+system/design/components/events/TSynEditEx.php
+  s_c2357eac294ffa::t_8018e816ef7df3 1-9
+system/design/components/events/TTabControl.php
+  s_c2357eac294ffa::t_0289c8183406d7 1-49
+system/design/components/events/TTrackBar.php
+  s_c2357eac294ffa::t_70f4b68cb43602 1-29
+system/design/components/events/TTrayIcon.php
+  s_c2357eac294ffa::t_36667b458530be 1-36
+system/design/components/events/TTreeView.php
+  s_c2357eac294ffa::t_fb9f713696b14e 1-73
+system/design/components/events/TUIButton.php
+  s_c2357eac294ffa::t_187c4243a37f24 1-47
+system/design/components/events/TUpDown.php
+  s_c2357eac294ffa::t_d423ffe2ce7830 1-61
+system/design/components/events/TVK.php
+  s_c2357eac294ffa::t_7653ca31d9fbde 1-7
+system/design/components/events/TVideoBox.php
+  s_c2357eac294ffa::t_af1596ea6779fc 1-57
+system/design/components/lang/TAnButton/ru.xml
+  s_c2357eac294ffa::t_b9f4d8d7b418fc 1-32
+system/design/components/lang/TChromiumEx/ru.xml
+  s_c2357eac294ffa::t_649ee87584eaaa 1-146
+system/design/components/lang/TColorBox/en.xml
+  s_c2357eac294ffa::t_455b8372ea8785 1-13
+system/design/components/lang/TColorBox/ru.xml
+  s_c2357eac294ffa::t_788e32090bcc9a 1-13
+system/design/components/lang/TDownload/en.xml
+  s_c2357eac294ffa::t_307f249c441070 1-29
+system/design/components/lang/TDownload/ru.xml
+  s_c2357eac294ffa::t_70f6d5c4e5a8c5 1-34
+system/design/components/lang/TFButton/ru.xml
+  s_c2357eac294ffa::t_3871c3291c492c 1-13
+system/design/components/lang/TFormProtect/ru.xml
+  s_c2357eac294ffa::t_84120365fcae8d 1-37
+system/design/components/lang/TIB/en.xml
+  s_c2357eac294ffa::t_87b0a4216f31b2 1-19
+system/design/components/lang/TIB/ru.xml
+  s_c2357eac294ffa::t_c76c51fba90e55 1-19
+system/design/components/lang/TLinkLabel/ru.xml
+  s_c2357eac294ffa::t_c739e07cbda784 1-29
+system/design/components/lang/TSB/ru.xml
+  s_c2357eac294ffa::t_06068274f07d30 1-110
+system/design/components/lang/TSampleDialog/ru.xml
+  s_c2357eac294ffa::t_cebcaa403b1bb7 1-42
+system/design/components/lang/TSplitter/en.xml
+  s_c2357eac294ffa::t_af72cdfc8c9228 1-9
+system/design/components/lang/TSplitter/ru.xml
+  s_c2357eac294ffa::t_a8e93ff44b2beb 1-30
+system/design/components/lang/TSwitcher/ru.xml
+  s_c2357eac294ffa::t_82cd232cff2e13 1-24
+system/design/components/methods/SQUALL_Player.php
+  s_c2357eac294ffa::t_6e1382f728a0a9 1-40
+system/design/components/methods/TAnButton.php
+  s_c2357eac294ffa::t_4d9a3b96a86236 1-22
+system/design/components/methods/TApplication.php
+  s_c2357eac294ffa::t_236cc7e4165bb9 1-47
+system/design/components/methods/TBackWork.php
+  s_c2357eac294ffa::t_9529cd82fc88f5 1-19
+system/design/components/methods/TBitBtn.php
+  s_c2357eac294ffa::t_7b388e8eac0d62 1-117
+system/design/components/methods/TButton.php
+  s_c2357eac294ffa::t_337de7e92ffc3b 1-82
+system/design/components/methods/TCanvas.php
+  s_c2357eac294ffa::t_d03c4c4056d57b 1-121
+system/design/components/methods/TCategoryButtons.php
+  s_c2357eac294ffa::t_ecdb2519ef0494 1-34
+system/design/components/methods/TCheckListBox.php
+  s_c2357eac294ffa::t_1fbe587e345d33 1-99
+system/design/components/methods/TChromium.php
+  s_c2357eac294ffa::t_cf86ba34531817 1-211
+system/design/components/methods/TChromiumEx.php
+  s_c2357eac294ffa::t_1f459daa354ecf 1-223
+system/design/components/methods/TClicker.php
+  s_c2357eac294ffa::t_df42683689be54 1-127
+system/design/components/methods/TColor.php
+  s_c2357eac294ffa::t_c1d4a60e57367f 1-23
+system/design/components/methods/TColorBox.php
+  s_c2357eac294ffa::t_f2c80bd9e3820c 1-67
+system/design/components/methods/TColorDialog.php
+  s_c2357eac294ffa::t_0bf0869be2dce5 1-13
+system/design/components/methods/TColorDialogEx.php
+  s_c2357eac294ffa::t_56015d5a3a466a 1-13
+system/design/components/methods/TComboBox.php
+  s_c2357eac294ffa::t_78e7f11c5f142a 1-71
+system/design/components/methods/TConstantList.php
+  s_c2357eac294ffa::t_7fde1930e1732e 1-13
+system/design/components/methods/TControlBar.php
+  s_c2357eac294ffa::t_3e0dff7d1f46f4 1-67
+system/design/components/methods/TControlCanvas.php
+  s_c2357eac294ffa::t_6cff2a008c53d6 1-121
+system/design/components/methods/TDE.php
+  s_c2357eac294ffa::t_a4e60669805eab 1-22
+system/design/components/methods/TDataVar.php
+  s_c2357eac294ffa::t_8efce33d188884 1-29
+system/design/components/methods/TDateTimePicker.php
+  s_c2357eac294ffa::t_6c4cfc513a1b26 1-67
+system/design/components/methods/TDirDialog.php
+  s_c2357eac294ffa::t_09e1d7dcdc0d1d 1-17
+system/design/components/methods/TDownload.php
+  s_c2357eac294ffa::t_cd192efc4a1a26 1-19
+system/design/components/methods/TEdit.php
+  s_c2357eac294ffa::t_322dc1dcee1283 1-82
+system/design/components/methods/TFButton.php
+  s_c2357eac294ffa::t_941209bbad6b0f 1-17
+system/design/components/methods/TFindDialogEx.php
+  s_c2357eac294ffa::t_96381647d1b661 1-15
+system/design/components/methods/TFontDialog.php
+  s_c2357eac294ffa::t_b5b9ccc74575e6 1-13
+system/design/components/methods/TFontDialogEx.php
+  s_c2357eac294ffa::t_a30f5f3d745141 1-13
+system/design/components/methods/TForm.php
+  s_c2357eac294ffa::t_3c1f37b0ce79fe 1-97
+system/design/components/methods/TFormProtect.php
+  s_c2357eac294ffa::t_a6bd41ab49218b 1-11
+system/design/components/methods/TFunction.php
+  s_c2357eac294ffa::t_490f4a811da748 1-19
+system/design/components/methods/TGroup.php
+  s_c2357eac294ffa::t_c5b494eacf4d61 1-98
+system/design/components/methods/TGroupBox.php
+  s_c2357eac294ffa::t_cb575e9caf1140 1-67
+system/design/components/methods/THotKey.php
+  s_c2357eac294ffa::t_95c4ac5639321a 1-67
+system/design/components/methods/TIB.php
+  s_c2357eac294ffa::t_74a721618b9c64 1-151
+system/design/components/methods/TImage.php
+  s_c2357eac294ffa::t_5e570599828e7b 1-88
+system/design/components/methods/TImageList.php
+  s_c2357eac294ffa::t_02f0afc8fea7c5 1-69
+system/design/components/methods/TImageListEx.php
+  s_c2357eac294ffa::t_f39219760e7429 1-69
+system/design/components/methods/TLabel.php
+  s_c2357eac294ffa::t_b1e105689ddb7a 1-82
+system/design/components/methods/TLabeledEdit.php
+  s_c2357eac294ffa::t_3a586d86d79c33 1-78
+system/design/components/methods/TLinkLabel.php
+  s_c2357eac294ffa::t_53f5b37b248f89 1-78
+system/design/components/methods/TListBox.php
+  s_c2357eac294ffa::t_24e59f08acfbcd 1-97
+system/design/components/methods/TListView.php
+  s_c2357eac294ffa::t_8ee034e9180525 1-78
+system/design/components/methods/TMImage.php
+  s_c2357eac294ffa::t_a6ea6821d380e9 1-132
+system/design/components/methods/TMainMenu.php
+  s_c2357eac294ffa::t_c442726d8af320 1-13
+system/design/components/methods/TMainMenuEx.php
+  s_c2357eac294ffa::t_4c40112adf5952 1-13
+system/design/components/methods/TMaskEdit.php
+  s_c2357eac294ffa::t_8d47ec29daa862 1-67
+system/design/components/methods/TMemo.php
+  s_c2357eac294ffa::t_84b4cd5c1f5b2d 1-137
+system/design/components/methods/TMusic.php
+  s_c2357eac294ffa::t_f56dcb883eabf8 1-43
+system/design/components/methods/TNextInspector.php
+  s_c2357eac294ffa::t_fb991afdf68845 1-31
+system/design/components/methods/TOpenDialog.php
+  s_c2357eac294ffa::t_cb508e8fa7efe6 1-13
+system/design/components/methods/TOpenDialogEx.php
+  s_c2357eac294ffa::t_1c5f88639c5eeb 1-13
+system/design/components/methods/TPageControl.php
+  s_c2357eac294ffa::t_288144afa0a437 1-90
+system/design/components/methods/TPageSetupDialogEx.php
+  s_c2357eac294ffa::t_3445e000dbcb87 1-11
+system/design/components/methods/TPanel.php
+  s_c2357eac294ffa::t_d3b20c06f87a81 1-82
+system/design/components/methods/TPopupMenu.php
+  s_c2357eac294ffa::t_92a60b659fd722 1-19
+system/design/components/methods/TPopupMenuEx.php
+  s_c2357eac294ffa::t_769e8f975979ef 1-19
+system/design/components/methods/TPrintDialogEx.php
+  s_c2357eac294ffa::t_f260fc9597da37 1-11
+system/design/components/methods/TProgressBar.php
+  s_c2357eac294ffa::t_f342cefc75f9c6 1-67
+system/design/components/methods/TRadioButton.php
+  s_c2357eac294ffa::t_2db46756f6ed5c 1-67
+system/design/components/methods/TRadioGroup.php
+  s_c2357eac294ffa::t_1c67645e273765 1-67
+system/design/components/methods/TReplaceDialogEx.php
+  s_c2357eac294ffa::t_255cb47bd92f66 1-15
+system/design/components/methods/TRichEdit.php
+  s_c2357eac294ffa::t_7d9f5037c23591 1-94
+system/design/components/methods/TRunningline.php
+  s_c2357eac294ffa::t_1a5983abf8cc1a 1-78
+system/design/components/methods/TSQUALLPlayer.php
+  s_c2357eac294ffa::t_d319f26633754b 1-40
+system/design/components/methods/TSampleDialog.php
+  s_c2357eac294ffa::t_e7d517e2cc7254 1-13
+system/design/components/methods/TSaveDialog.php
+  s_c2357eac294ffa::t_dcb3ecdccc6407 1-13
+system/design/components/methods/TSaveDialogEx.php
+  s_c2357eac294ffa::t_6b0d5f7cff55f7 1-13
+system/design/components/methods/TScreen.php
+  s_c2357eac294ffa::t_d82b1ddbde6134 1-17
+system/design/components/methods/TScreenRecorder.php
+  s_c2357eac294ffa::t_d71b7d9557015b 1-19
+system/design/components/methods/TScrollBar.php
+  s_c2357eac294ffa::t_e5ad9665181b49 1-67
+system/design/components/methods/TScrollBox.php
+  s_c2357eac294ffa::t_d37f21c7cd1e16 1-67
+system/design/components/methods/TServer.php
+  s_c2357eac294ffa::t_96b82fb5e4568b 1-29
+system/design/components/methods/TShape.php
+  s_c2357eac294ffa::t_187b57927e196f 1-67
+system/design/components/methods/TSizeCtrl.php
+  s_c2357eac294ffa::t_d095a663c16ad2 1-61
+system/design/components/methods/TSkinManager.php
+  s_c2357eac294ffa::t_03679e89ac751b 1-23
+system/design/components/methods/TSkype.php
+  s_c2357eac294ffa::t_580801b647ec94 1-53
+system/design/components/methods/TSpeedButton.php
+  s_c2357eac294ffa::t_d1ef0bc4390453 1-116
+system/design/components/methods/TStaticText.php
+  s_c2357eac294ffa::t_d4b7bdab61438f 1-82
+system/design/components/methods/TStatusBar.php
+  s_c2357eac294ffa::t_969d8cc8c1a418 1-71
+system/design/components/methods/TStringGrid.php
+  s_c2357eac294ffa::t_e208f9286f48c3 1-133
+system/design/components/methods/TStringGridMod.php
+  s_c2357eac294ffa::t_f150fd0e1da07e 1-230
+system/design/components/methods/TStyledBtn.php
+  s_c2357eac294ffa::t_3c8ae5ac66b87d 1-31
+system/design/components/methods/TSwitcher.php
+  s_c2357eac294ffa::t_e0511c15d39bf2 1-78
+system/design/components/methods/TSynEdit.php
+  s_c2357eac294ffa::t_91459c8d42ebbf 1-17
+system/design/components/methods/TSynEditEx.php
+  s_c2357eac294ffa::t_629d6b72cbfcdb 1-23
+system/design/components/methods/TTabControl.php
+  s_c2357eac294ffa::t_1706939eae4d61 1-78
+system/design/components/methods/TTarget.php
+  s_c2357eac294ffa::t_1a21dbb3fcff12 1-58
+system/design/components/methods/TTrackBar.php
+  s_c2357eac294ffa::t_518cbad2a2c14f 1-67
+system/design/components/methods/TTrayIcon.php
+  s_c2357eac294ffa::t_b1ef00e56f5c26 1-18
+system/design/components/methods/TTreeView.php
+  s_c2357eac294ffa::t_67acdb3e27a800 1-77
+system/design/components/methods/TUIButton.php
+  s_c2357eac294ffa::t_3f794034801151 1-89
+system/design/components/methods/TUpDown.php
+  s_c2357eac294ffa::t_1a8b84b75e268f 1-67
+system/design/components/methods/TVK.php
+  s_c2357eac294ffa::t_9f1a2d55f64dcd 1-71
+system/design/components/methods/TVideoBox.php
+  s_c2357eac294ffa::t_8da2a2c992dda8 1-179
+system/design/components/methods/TWiFiModule.php
+  s_c2357eac294ffa::t_9cf85a223981f2 1-90
+system/design/components/methods/TWinAPI.php
+  s_c2357eac294ffa::t_3abccaa8c60ace 1-329
+system/design/components/modifers/TFunction.php
+  s_c2357eac294ffa::t_d68c04129c2f68 1-16
+system/design/components/modules/TAnButton.php
+  s_c2357eac294ffa::t_75ceca1cf85902 1-2
+system/design/components/modules/TCategoryButtons.php
+  s_c2357eac294ffa::t_f8a939f8a4cc3e 1-146
+system/design/components/modules/TChromiumEx.php
+  s_c2357eac294ffa::t_1bb0f65d4a67c1 1-79
+system/design/components/modules/TClicker.php
+  s_c2357eac294ffa::t_74c9144ea397ef 1-525
+system/design/components/modules/TColor.php
+  s_c2357eac294ffa::t_452b8fe0e274cb 1-164
+system/design/components/modules/TColorDialogEx.php
+  s_c2357eac294ffa::t_8e34a268776878 1-28
+system/design/components/modules/TDE.php
+  s_c2357eac294ffa::t_4fc88581fa35f9 1-22
+system/design/components/modules/TDataVar.php
+  s_c2357eac294ffa::t_4d1edea0dc88cb 1-114
+system/design/components/modules/TDirDialog.php
+  s_c2357eac294ffa::t_c2e5facb053e07 1-32
+system/design/components/modules/TDownload.php
+  s_c2357eac294ffa::t_e0dcdce387e5d2 1-240
+system/design/components/modules/TDropFiles.php
+  s_c2357eac294ffa::t_1565cbfc135df9 1-25
+system/design/components/modules/TFButton.php
+  s_c2357eac294ffa::t_13ad075a7c4424 1-71
+system/design/components/modules/TFindDialogEx.php
+  s_c2357eac294ffa::t_db4082451a6105 1-30
+system/design/components/modules/TFlatButton.php
+  s_c2357eac294ffa::t_00e516fb086b7b 1-63
+system/design/components/modules/TFontDialogEx.php
+  s_c2357eac294ffa::t_bd21f2ef4970a6 1-30
+system/design/components/modules/TFormProtect.php
+  s_c2357eac294ffa::t_252b3c7246c01b 1-122
+system/design/components/modules/TFuncTimer.php
+  s_c2357eac294ffa::t_1b92b7b3b450bf 1-54
+system/design/components/modules/TFunction.php
+  s_c2357eac294ffa::t_dff698c956ee30 1-225
+system/design/components/modules/TGoogleVoice.php
+  s_c2357eac294ffa::t_a8aea0d02f385b 1-240
+system/design/components/modules/TIB.php
+  s_c2357eac294ffa::t_c7afcc6eb9924c 1-165
+system/design/components/modules/TImageListEx.php
+  s_c2357eac294ffa::t_bcfc3e72ccc1ca 1-38
+system/design/components/modules/TLinkLabel.php
+  s_c2357eac294ffa::t_31d1a8b18c78ef 1-123
+system/design/components/modules/TLoader.php
+  s_c2357eac294ffa::t_e67703597b4908 1-28
+system/design/components/modules/TLocalization.php
+  s_c2357eac294ffa::t_6380385d711047 1-76
+system/design/components/modules/TMainMenuEx.php
+  s_c2357eac294ffa::t_2d6ec323cb6e88 1-63
+system/design/components/modules/TMonthCalendar.php
+  s_c2357eac294ffa::t_1b888bada39644 1-18
+system/design/components/modules/TMultiButton.php
+  s_c2357eac294ffa::t_477e3f3549648b 1-37
+system/design/components/modules/TMusic.php
+  s_c2357eac294ffa::t_fb223c74063fa1 1-156
+system/design/components/modules/TNextInspector.php
+  s_c2357eac294ffa::t_ba780a0ee1e514 1-149
+system/design/components/modules/TOpenDialogEx.php
+  s_c2357eac294ffa::t_3f66fbfad8bb02 1-35
+system/design/components/modules/TPageSetupDialogEx.php
+  s_c2357eac294ffa::t_9f3f31d1d05fe5 1-39
+system/design/components/modules/TPopupMenuEx.php
+  s_c2357eac294ffa::t_2f9d08a041f3a9 1-105
+system/design/components/modules/TPrintDialogEx.php
+  s_c2357eac294ffa::t_933dd8eb6513f1 1-36
+system/design/components/modules/TReplaceDialogEx.php
+  s_c2357eac294ffa::t_f320dab91faf7a 1-33
+system/design/components/modules/TRunningline.php
+  s_c2357eac294ffa::t_1e54e4e08ce56f 1-76
+system/design/components/modules/TSB.php
+  s_c2357eac294ffa::t_dab4ecb536b3fa 1-115
+system/design/components/modules/TSQUALLPlayer.php
+  s_c2357eac294ffa::t_b6df40c8fa270c 1-49
+system/design/components/modules/TSampleDialog.php
+  s_c2357eac294ffa::t_6892e2208e839c 1-175
+system/design/components/modules/TSaveDialogEx.php
+  s_c2357eac294ffa::t_4e8de778dd537c 1-34
+system/design/components/modules/TScreenRecorder.php
+  s_c2357eac294ffa::t_fc68f3e200085f 1-45
+system/design/components/modules/TServer.php
+  s_c2357eac294ffa::t_3d13330c297322 1-39
+system/design/components/modules/TSkinManager.php
+  s_c2357eac294ffa::t_1a149e87ba7f95 1-106
+system/design/components/modules/TSkype.php
+  s_c2357eac294ffa::t_1890e606ffee00 1-75
+system/design/components/modules/TStringGridMod.php
+  s_c2357eac294ffa::t_70b03682105212 1-335
+system/design/components/modules/TStyledBtn.php
+  s_c2357eac294ffa::t_d55c3d3aa11dd6 1-64
+system/design/components/modules/TSwitcher.php
+  s_c2357eac294ffa::t_0a346c97115891 1-227
+system/design/components/modules/TSynEditEx.php
+  s_c2357eac294ffa::t_7c86b0f609f762 1-26
+system/design/components/modules/TTarget.php
+  s_c2357eac294ffa::t_eb0c71c588ff2e 1-431
+system/design/components/modules/TTrayIcon.php
+  s_c2357eac294ffa::t_2e5e5c72aecd32 1-50
+system/design/components/modules/TUIButton.php
+  s_c2357eac294ffa::t_c98ec715377e3a 1-292
+system/design/components/modules/TUpDown.php
+  s_c2357eac294ffa::t_a21baa5235bae2 1-8
+system/design/components/modules/TVK.php
+  s_c2357eac294ffa::t_922d2f13c4dc6d 1-92
+system/design/components/modules/TVideoBox.php
+  s_c2357eac294ffa::t_7b921d8fad38ce 1-65
+system/design/components/modules/TWiFiModule.php
+  s_c2357eac294ffa::t_61049e0254693a 1-105
+system/design/components/modules/TWinAPI.php
+  s_c2357eac294ffa::t_4cf6fb36863f6b 1-354
+system/design/components/modules/TXors3D.php
+  s_c2357eac294ffa::t_382cb5d8333e0b 1-25
+system/design/components/properties/SQUALL_Player.php
+  s_c2357eac294ffa::t_9901f578d8864d 1-93
+system/design/components/properties/TAnButton.php
+  s_c2357eac294ffa::t_2a720420ef67ba 1-22
+system/design/components/properties/TApplication.php
+  s_c2357eac294ffa::t_575861c148d1e1 1-10
+system/design/components/properties/TBevel.php
+  s_c2357eac294ffa::t_ec2b423419a277 1-85
+system/design/components/properties/TBitBtn.php
+  s_c2357eac294ffa::t_4198f8fafb4112 1-171
+system/design/components/properties/TButton.php
+  s_c2357eac294ffa::t_d66e0483e93202 1-100
+system/design/components/properties/TCategoryButtons.php
+  s_c2357eac294ffa::t_4ac8cfd3462ec5 1-164
+system/design/components/properties/TCheckBox.php
+  s_c2357eac294ffa::t_e57bfcd4c5a58d 1-112
+system/design/components/properties/TCheckListBox.php
+  s_c2357eac294ffa::t_9b04f91b4525a6 1-189
+system/design/components/properties/TChromium.php
+  s_c2357eac294ffa::t_531988aeb897f9 1-224
+system/design/components/properties/TChromiumEx.php
+  s_c2357eac294ffa::t_ff2e04bd09f2b6 1-224
+system/design/components/properties/TClicker.php
+  s_c2357eac294ffa::t_4c8970a6e0db88 1-4
+system/design/components/properties/TColor.php
+  s_c2357eac294ffa::t_5d2916fb39f801 1-44
+system/design/components/properties/TColorBox.php
+  s_c2357eac294ffa::t_0ce5df8c136ce3 1-133
+system/design/components/properties/TColorDialogEx.php
+  s_c2357eac294ffa::t_bb568f1fa5146f 1-16
+system/design/components/properties/TComboBox.php
+  s_c2357eac294ffa::t_26c5cd58f723a0 1-175
+system/design/components/properties/TConstantList.php
+  s_c2357eac294ffa::t_d34871a3a59c5e 1-10
+system/design/components/properties/TControlBar.php
+  s_c2357eac294ffa::t_cf4e2f29a79378 1-179
+system/design/components/properties/TControlCanvas.php
+  s_c2357eac294ffa::t_6533608109ff1f 1-45
+system/design/components/properties/TDE.php
+  s_c2357eac294ffa::t_950338baf46c5e 1-22
+system/design/components/properties/TDataVar.php
+  s_c2357eac294ffa::t_6defdc09355f5a 1-41
+system/design/components/properties/TDateTimePicker.php
+  s_c2357eac294ffa::t_8bfc584370fcdb 1-133
+system/design/components/properties/TDirDialog.php
+  s_c2357eac294ffa::t_f8c6e4cbb84d3e 1-22
+system/design/components/properties/TDownload.php
+  s_c2357eac294ffa::t_e426abec1150aa 1-74
+system/design/components/properties/TDropFiles.php
+  s_c2357eac294ffa::t_a1d2b57b0aa49c 1-12
+system/design/components/properties/TEdit.php
+  s_c2357eac294ffa::t_b6238a79541a81 1-190
+system/design/components/properties/TFButton.php
+  s_c2357eac294ffa::t_6c4225283ead2e 1-70
+system/design/components/properties/TFindDialogEx.php
+  s_c2357eac294ffa::t_908c67697f7015 1-10
+system/design/components/properties/TFlatButton.php
+  s_c2357eac294ffa::t_2bac865ff3d568 1-85
+system/design/components/properties/TFontDialog.php
+  s_c2357eac294ffa::t_3be1352fefbfc7 1-28
+system/design/components/properties/TFontDialogEx.php
+  s_c2357eac294ffa::t_2401b24cf04614 1-28
+system/design/components/properties/TForm.php
+  s_c2357eac294ffa::t_7fb3fdb9741e67 1-249
+system/design/components/properties/TFormProtect.php
+  s_c2357eac294ffa::t_8f210b2381ddc9 1-44
+system/design/components/properties/TFuncTimer.php
+  s_c2357eac294ffa::t_4ef46b8d3d3c2b 1-40
+system/design/components/properties/TFunction.php
+  s_c2357eac294ffa::t_63119bab6287ad 1-47
+system/design/components/properties/TGoogleVoice.php
+  s_c2357eac294ffa::t_04e34c5eafa3c2 1-17
+system/design/components/properties/TGroup.php
+  s_c2357eac294ffa::t_a2439af3d619b5 1-61
+system/design/components/properties/TGroupBox.php
+  s_c2357eac294ffa::t_3ada557ea4d8e9 1-139
+system/design/components/properties/THotKey.php
+  s_c2357eac294ffa::t_d77e081e4598ca 1-70
+system/design/components/properties/TIB.php
+  s_c2357eac294ffa::t_5578d768652d3e 1-105
+system/design/components/properties/TImageList.php
+  s_c2357eac294ffa::t_eb0958fdc074a6 1-34
+system/design/components/properties/TImageListEx.php
+  s_c2357eac294ffa::t_8aefe47eeb010a 1-65
+system/design/components/properties/TLabel.php
+  s_c2357eac294ffa::t_1237758e9a7620 1-118
+system/design/components/properties/TLabeledEdit.php
+  s_c2357eac294ffa::t_ccdc99a32fbe51 1-201
+system/design/components/properties/TLinkLabel.php
+  s_c2357eac294ffa::t_fbb3d0020f2a2f 1-124
+system/design/components/properties/TListBox.php
+  s_c2357eac294ffa::t_24e56362e09bd9 1-211
+system/design/components/properties/TListView.php
+  s_c2357eac294ffa::t_af91d7a4c320a9 1-252
+system/design/components/properties/TLoader.php
+  s_c2357eac294ffa::t_2e54bd03b16002 1-47
+system/design/components/properties/TLocalization.php
+  s_c2357eac294ffa::t_a639ffcc4843ac 1-37
+system/design/components/properties/TMImage.php
+  s_c2357eac294ffa::t_3bff54951a6ec7 1-116
+system/design/components/properties/TMainMenuEx.php
+  s_c2357eac294ffa::t_05474a80dba85e 1-18
+system/design/components/properties/TMaskEdit.php
+  s_c2357eac294ffa::t_ba7b0d1f899e89 1-160
+system/design/components/properties/TMemo.php
+  s_c2357eac294ffa::t_b20c89cc9ac5e8 1-180
+system/design/components/properties/TMenuItem.php
+  s_c2357eac294ffa::t_58ea1b02e895df 1-66
+system/design/components/properties/TMonthCalendar.php
+  s_c2357eac294ffa::t_0507c16f10b4c6 1-102
+system/design/components/properties/TMultiButton.php
+  s_c2357eac294ffa::t_43173886649a86 1-80
+system/design/components/properties/TMusic.php
+  s_c2357eac294ffa::t_8258bb805cf868 1-40
+system/design/components/properties/TNextInspector.php
+  s_c2357eac294ffa::t_91f656b314fc9c 1-131
+system/design/components/properties/TOpenDialog.php
+  s_c2357eac294ffa::t_72d1aca675cb9a 1-56
+system/design/components/properties/TOpenDialogEx.php
+  s_c2357eac294ffa::t_dd7078fb28910a 1-56
+system/design/components/properties/TPageControl.php
+  s_c2357eac294ffa::t_ccd272c1a75587 1-120
+system/design/components/properties/TPageSetupDialogEx.php
+  s_c2357eac294ffa::t_371dc16e89c217 1-45
+system/design/components/properties/TPanel.php
+  s_c2357eac294ffa::t_dfd851e44d1f99 1-192
+system/design/components/properties/TPopupMenuEx.php
+  s_c2357eac294ffa::t_ac3f5242fc5545 1-23
+system/design/components/properties/TPrintDialogEx.php
+  s_c2357eac294ffa::t_12a0c35c38a54d 1-48
+system/design/components/properties/TProgressBar.php
+  s_c2357eac294ffa::t_c5888992c1b74a 1-96
+system/design/components/properties/TRadioButton.php
+  s_c2357eac294ffa::t_cf511bee13398e 1-98
+system/design/components/properties/TRadioGroup.php
+  s_c2357eac294ffa::t_b5ee30afdc373b 1-132
+system/design/components/properties/TReplaceDialogEx.php
+  s_c2357eac294ffa::t_80db3c2968ac85 1-16
+system/design/components/properties/TRichEdit.php
+  s_c2357eac294ffa::t_9b3cafe303c0ae 1-181
+system/design/components/properties/TRunningline.php
+  s_c2357eac294ffa::t_64f2595de8f9e5 1-33
+system/design/components/properties/TSB.php
+  s_c2357eac294ffa::t_11d81194ef33df 1-129
+system/design/components/properties/TSQUALLPlayer.php
+  s_c2357eac294ffa::t_cdc98d4664634d 1-93
+system/design/components/properties/TSampleDialog.php
+  s_c2357eac294ffa::t_1ca3b02fafdc70 1-79
+system/design/components/properties/TSaveDialog.php
+  s_c2357eac294ffa::t_53c19214876a71 1-36
+system/design/components/properties/TSaveDialogEx.php
+  s_c2357eac294ffa::t_b89a20bcfeec96 1-36
+system/design/components/properties/TScreen.php
+  s_c2357eac294ffa::t_c11f612247e4fc 1-20
+system/design/components/properties/TScreenRecorder.php
+  s_c2357eac294ffa::t_5eff9f2041667e 1-11
+system/design/components/properties/TScrollBar.php
+  s_c2357eac294ffa::t_9dc307a488e72c 1-104
+system/design/components/properties/TScrollBox.php
+  s_c2357eac294ffa::t_58727dcc5afe38 1-108
+system/design/components/properties/TServer.php
+  s_c2357eac294ffa::t_0703e880d4b542 1-11
+system/design/components/properties/TShape.php
+  s_c2357eac294ffa::t_9532d50f5725f1 1-99
+system/design/components/properties/TSizeCtrl.php
+  s_c2357eac294ffa::t_b8ee945c70a85b 1-64
+system/design/components/properties/TSkinManager.php
+  s_c2357eac294ffa::t_c5e9667f028be7 1-23
+system/design/components/properties/TSkype.php
+  s_c2357eac294ffa::t_71722b2258ba72 1-9
+system/design/components/properties/TSpeedButton.php
+  s_c2357eac294ffa::t_f5c1d4ba253671 1-130
+system/design/components/properties/TSplitter.php
+  s_c2357eac294ffa::t_3662335ab3d599 1-85
+system/design/components/properties/TStaticText.php
+  s_c2357eac294ffa::t_b3262b175fedcc 1-111
+system/design/components/properties/TStatusBar.php
+  s_c2357eac294ffa::t_d2f22f71a72342 1-65
+system/design/components/properties/TStringGrid.php
+  s_c2357eac294ffa::t_47e8621e2a82f6 1-162
+system/design/components/properties/TStringGridMod.php
+  s_c2357eac294ffa::t_38d4653b927e90 1-160
+system/design/components/properties/TStyledBtn.php
+  s_c2357eac294ffa::t_9490b2a3581fab 1-120
+system/design/components/properties/TSwitcher.php
+  s_c2357eac294ffa::t_ff652b9c68ae59 1-63
+system/design/components/properties/TSynEdit.php
+  s_c2357eac294ffa::t_9b86b4d59e0b1c 1-244
+system/design/components/properties/TSynEditEx.php
+  s_c2357eac294ffa::t_ba19dc5a2c28fc 1-152
+system/design/components/properties/TTabControl.php
+  s_c2357eac294ffa::t_a208f023d31be0 1-115
+system/design/components/properties/TTarget.php
+  s_c2357eac294ffa::t_485eb3e39c3acb 1-5
+system/design/components/properties/TTrackBar.php
+  s_c2357eac294ffa::t_f849fd4ba51fb2 1-148
+system/design/components/properties/TTrayIcon.php
+  s_c2357eac294ffa::t_0c5c73d462c0b9 1-86
+system/design/components/properties/TTreeView.php
+  s_c2357eac294ffa::t_d07725d4a4114f 1-181
+system/design/components/properties/TUIButton.php
+  s_c2357eac294ffa::t_fa026609b32469 1-112
+system/design/components/properties/TUpDown.php
+  s_c2357eac294ffa::t_55206cedba3017 1-113
+system/design/components/properties/TVK.php
+  s_c2357eac294ffa::t_f8e109fc760e61 1-7
+system/design/components/properties/TVideoBox.php
+  s_c2357eac294ffa::t_69c5eb623967c3 1-86
+system/design/components/properties/TWiFiModule.php
+  s_c2357eac294ffa::t_795d0b4350b3ea 1-7
+system/design/components/properties/TWinAPI.php
+  s_c2357eac294ffa::t_fa2035d72216b7 1-5
+system/design/components/properties/TXors3D.php
+  s_c2357eac294ffa::t_23d26f750e891d 1-17
+system/design/data/act_panel/act_panel.cfg
+  s_c2357eac294ffa::t_9d6a58473d6d49 1-5
+system/design/data/act_panel/act_panel.php
+  s_c2357eac294ffa::t_d3bea94c27a965 1-16
+system/design/dialogs.php
+  s_c2357eac294ffa::t_5a352e0da0e948 1-7
+system/design/editor_types/CHECK.php
+  s_c2357eac294ffa::t_e86c1d9f0b6bea 1-54
+system/design/editor_types/COMBO.php
+  s_c2357eac294ffa::t_b481324844a637 1-62
+system/design/editor_types/INPUT_DLG.php
+  s_c2357eac294ffa::t_c2f9a408a7a3b3 1-82
+system/design/editor_types/LIST.php
+  s_c2357eac294ffa::t_02aafb4fa573a8 1-84
+system/design/editor_types/OBJECTS.php
+  s_c2357eac294ffa::t_88517b6426bab6 1-93
+system/design/editor_types/VARS.php
+  s_c2357eac294ffa::t_2e39c7c9813ac2 1-80
+system/design/events.php
+  s_c2357eac294ffa::t_17f6c4e27198e7 1-22
+system/design/init.php
+  s_c2357eac294ffa::t_8f5004431873e2 1-103
+system/design/main.php
+  s_c2357eac294ffa::t_6a61c88224d0bd 1-106
+system/dfm/uAbout.dfm
+  s_c2357eac294ffa::t_2ba9673d6a8f0f 1-1065
+system/dfm/uAbout.php
+  s_c2357eac294ffa::t_3caa0ae58ca7c3 1-31
+system/dfm/uBuildCompleted.dfm
+  s_c2357eac294ffa::t_272b9feb78a540 1-234
+system/dfm/uBuildCompleted.php
+  s_c2357eac294ffa::t_257014f356ed05 1-20
+system/dfm/uBuildProgram.dfm
+  s_c2357eac294ffa::t_7fb2786fe2ae8d 1-1224
+system/dfm/uComponents.dfm
+  s_c2357eac294ffa::t_64ea0859fd4c51 1-56
+system/dfm/uEasySelectDialog.dfm
+  s_c2357eac294ffa::t_b2344df983ad72 1-580
+system/dfm/uEasySelectDialog.php
+  s_c2357eac294ffa::t_4453ee5079cc08 1-434
+system/dfm/uEdit.dfm
+  s_c2357eac294ffa::t_6efccef64142b2 1-19
+system/dfm/uFindDialog.dfm
+  s_c2357eac294ffa::t_9b343fdf2e200f 1-110
+system/dfm/uFindError.dfm
+  s_c2357eac294ffa::t_1b4fe1dc4c4335 1-326
+system/dfm/uFindError.php
+  s_c2357eac294ffa::t_db6bbb9edc6f44 1-13
+system/dfm/uFormList.dfm
+  s_c2357eac294ffa::t_72c0cff330a766 1-147
+system/dfm/uFormProperties.dfm
+  s_c2357eac294ffa::t_24a7dd4225825b 1-267
+system/dfm/uImageView.dfm
+  s_c2357eac294ffa::t_3a2882bd1f24fe 1-273
+system/dfm/uInputText.dfm
+  s_c2357eac294ffa::t_018a9a90abcd4c 1-56
+system/dfm/uInspect.dfm
+  s_c2357eac294ffa::t_c485c194188f6b 1-50
+system/dfm/uInspect.php
+  s_c2357eac294ffa::t_d79aaee5cf7e12 1-3
+system/dfm/uLogoIn.dfm
+  s_c2357eac294ffa::t_88b1797856a9c8 1-17550
+system/dfm/uMSBCreator.dfm
+  s_c2357eac294ffa::t_d1135cc5c2868e 1-14292
+system/dfm/uMSBCreator.php
+  s_c2357eac294ffa::t_ddc411c341961d 1-113
+system/dfm/uMain.dfm
+  s_c2357eac294ffa::t_903fa59d58738d 1-2251
+system/dfm/uMain.php
+  s_c2357eac294ffa::t_cc582802ceff1d 1-690
+system/dfm/uMenuEditor.dfm
+  s_c2357eac294ffa::t_31bfe4e86f7cf3 1-640
+system/dfm/uMenuEditor.php
+  s_c2357eac294ffa::t_50efbe0e588e0c 1-390
+system/dfm/uNewProject.dfm
+  s_c2357eac294ffa::t_f8adee54836d08 1-131
+system/dfm/uNewProject.php
+  s_c2357eac294ffa::t_551d219ba37b35 1-11
+system/dfm/uObjectInspector.dfm
+  s_c2357eac294ffa::t_daee01a104e395 1-47
+system/dfm/uObjectInspector.php
+  s_c2357eac294ffa::t_4fed2e2533ca79 1
+system/dfm/uOptionBuild.dfm
+  s_c2357eac294ffa::t_c4cd6565bebf9a 1-197
+system/dfm/uOptionBuild.php
+  s_c2357eac294ffa::t_1e2b2b094372fc 1-14
+system/dfm/uOptions.dfm
+  s_c2357eac294ffa::t_b1adb47a0d53b3 1-153
+system/dfm/uPHPEditor.dfm
+  s_c2357eac294ffa::t_9fcde70964b0f6 1-931
+system/dfm/uPHPEditor.php
+  s_c2357eac294ffa::t_97d105ace95463 1-293
+system/dfm/uPHPModules.dfm
+  s_c2357eac294ffa::t_162a0d0d7bf0b6 1-161
+system/dfm/uPLoading.dfm
+  s_c2357eac294ffa::t_5d8aaa9ac943f7 1-178
+system/dfm/uProjectOptions.dfm
+  s_c2357eac294ffa::t_eaa5d062455d50 1-86
+system/dfm/uPropsAndEvents.dfm
+  s_c2357eac294ffa::t_16d2c72a71e439 1-407
+system/dfm/uReplaceEditor.dfm
+  s_c2357eac294ffa::t_72ca347cbed909 1-172
+system/dfm/uReplaceEditor.php
+  s_c2357eac294ffa::t_06ac21edc02139 1-30
+system/dfm/uRunDebug.dfm
+  s_c2357eac294ffa::t_ea6da3eb4e7aa4 1-170
+system/dfm/uRunDebug.php
+  s_c2357eac294ffa::t_6e04b4966f4fcd 1-84
+system/dfm/uSizesPosition.dfm
+  s_c2357eac294ffa::t_1791edaca8ee6d 1-167
+system/dfm/uSynSettings.dfm
+  s_c2357eac294ffa::t_6de3188cb4c102 1-178
+system/dfm/uSynSettings.php
+  s_c2357eac294ffa::t_cb64aca89e2f72 1-252
+system/dfm/uedt_EventTypes.dfm
+  s_c2357eac294ffa::t_88040568dac332 1-22
+system/dfm/uedt_Text.dfm
+  s_c2357eac294ffa::t_211be5b5152302 1-62
+system/ext/TClicker.dspak
+  s_c2357eac294ffa::t_8b4bb3c8a71a31 1-5
+system/ext/TClicker.info
+  s_c2357eac294ffa::t_f262173cc339ea 1
+system/ext/TColor.dspak
+  s_c2357eac294ffa::t_2eda0fdc9ce0aa 1-5
+system/ext/TColor.info
+  s_c2357eac294ffa::t_065ee00bcdb2ce 1
+system/ext/TColorBox.dspak
+  s_c2357eac294ffa::t_7308bdf9e45129 1-5
+system/ext/TColorBox.info
+  s_c2357eac294ffa::t_4d3ff868322206 1
+system/ext/TFButton.dspak
+  s_c2357eac294ffa::t_ef888a5f8f9d38 1-5
+system/ext/TIB.dspak
+  s_c2357eac294ffa::t_8f5183f41ea5c6 1-5
+system/ext/TIB.info
+  s_c2357eac294ffa::t_88964699f042e4 1
+system/ext/TListView.dspak
+  s_c2357eac294ffa::t_f5f66d8cd536f7 1-5
+system/ext/TListView.info
+  s_c2357eac294ffa::t_3fd361540ff06c 1
+system/ext/TMultiButton.dspak
+  s_c2357eac294ffa::t_50b6219f053ce6 1-5
+system/ext/TMusic.dspak
+  s_c2357eac294ffa::t_582ceab2aaadfa 1-5
+system/ext/TServer.dspak
+  s_c2357eac294ffa::t_b93ba04fac7b4a 1-5
+system/ext/TServer.info
+  s_c2357eac294ffa::t_b1b095d1038ae3 1
+system/ext/TSkinManager.dspak
+  s_c2357eac294ffa::t_c8594e4d056067 1-5
+system/ext/TStringGridMod.dspak
+  s_c2357eac294ffa::t_565669e64e04d1 1-5
+system/ext/TStringGridMod.info
+  s_c2357eac294ffa::t_29ff6415ef4add 1
+system/ext/TStyledBtn.dspak
+  s_c2357eac294ffa::t_fc27d812579418 1-5
+system/ext/TSynEditEx.dspak
+  s_c2357eac294ffa::t_44d6bc8fefd64e 1-5
+system/ext/TTarget.dspak
+  s_c2357eac294ffa::t_2044335fd00426 1-5
+system/ext/TWinAPI.dspak
+  s_c2357eac294ffa::t_31557fccd28acc 1-5
+system/ext/TWinAPI.info
+  s_c2357eac294ffa::t_7ae01f4a87a471 1
+system/include.pse
+  s_c2357eac294ffa::t_e542e4501e2f05 1-207
+system/lang/en.lng
+  s_c2357eac294ffa::t_2644542bace56e 1-5
+system/lang/en/messages.php
+  s_c2357eac294ffa::t_22ee7792e2d837 1-179
+system/lang/ru.lng
+  s_c2357eac294ffa::t_ba49b565a2342c 1-5
+system/lang/ru/messages.php
+  s_c2357eac294ffa::t_1b589af2d15ae7 1-1070
+system/libs/bcompiler.php
+  s_c2357eac294ffa::t_6c8133f27e40e4 1-105
+system/libs/catbuttons.php
+  s_c2357eac294ffa::t_f300aedd6c5e8f 1-146
+system/libs/data.php
+  s_c2357eac294ffa::t_2ed302754a0049 1-71
+system/libs/docking.php
+  s_c2357eac294ffa::t_44eb96c8b16f25 1-20
+system/libs/mvc.php
+  s_c2357eac294ffa::t_d0fb58986cc848 1-112
+system/libs/syntax.php
+  s_c2357eac294ffa::t_955bb1059dc460 1-670
+system/libs/vseditor.php
+  s_c2357eac294ffa::t_89f64d1f16f677 1-149
+system/libs/zip.php
+  s_c2357eac294ffa::t_63e2536a97489e 1-200
+system/models/actions.php
+  s_c2357eac294ffa::t_0e596802bac078 1-644
+system/models/build.php
+  s_c2357eac294ffa::t_6751048259b3f2 1-121
+system/models/compile.php
+  s_c2357eac294ffa::t_caf931955a0d34 1-799
+system/models/complete.php
+  s_c2357eac294ffa::t_b59b9fe6638d7c 1-316
+system/models/copyer.php
+  s_c2357eac294ffa::t_a16d5b18d5ee6b 1-305
+system/models/debug.php
+  s_c2357eac294ffa::t_e5e4503ed36ff9 1-96
+system/models/design.php
+  s_c2357eac294ffa::t_b61ac4e258bb60 1-1081
+system/models/dialogs_ex.php
+  s_c2357eac294ffa::t_8f07a06fc818a6 1-342
+system/models/dsapi.php
+  s_c2357eac294ffa::t_315be7ae91fc81 1-214
+system/models/evalproject.php
+  s_c2357eac294ffa::t_19e81dd907985b 1-224
+system/models/events.php
+  s_c2357eac294ffa::t_1b15d71b57b85d 1-412
+system/models/formatter.php
+  s_c2357eac294ffa::t_fe2ff7597d8b32 1-82
+system/models/history.php
+  s_c2357eac294ffa::t_eb7be4791a8e7f 1-131
+system/models/images.php
+  s_c2357eac294ffa::t_c9f6c9c04f47e2 1-51
+system/models/inspector.php
+  s_c2357eac294ffa::t_303a7deca85de7 1-253
+system/models/masters.php
+  s_c2357eac294ffa::t_0793f6c222aac0 1-60
+system/models/modules.php
+  s_c2357eac294ffa::t_e33fd9339db3b4 1-204
+system/models/options.php
+  s_c2357eac294ffa::t_668fac956b79dd 1-432
+system/models/project.php
+  s_c2357eac294ffa::t_33836fc2b9f8f2 1-964
+system/models/propcomponents_ex.php
+  s_c2357eac294ffa::t_9355c01a485590 1-168
+system/models/properties.php
+  s_c2357eac294ffa::t_233184e6b1758a 1-1254
+system/models/syntaxCheck.php
+  s_c2357eac294ffa::t_07a6e486559074 1-192
+system/models/upx.php
+  s_c2357eac294ffa::t_50a3e2d4dca2d6 1-41
+system/models/utils.php
+  s_c2357eac294ffa::t_0a9851aa5f8386 1-704
+system/modules/CCS.php
+  s_c2357eac294ffa::t_6623b43de95d21 1-21
+system/modules/Downloader.php
+  s_c2357eac294ffa::t_79d83b67c738f5 1-40
+system/modules/Extensions.inc
+  s_c2357eac294ffa::t_8922f331c4472a 1-1040
+system/modules/animation.php
+  s_c2357eac294ffa::t_f66b4959a8ae91 1-238
+system/modules/anovisual.php
+  s_c2357eac294ffa::t_60ce944ea52e28 1-112
+system/modules/bcompiler.php
+  s_c2357eac294ffa::t_8e8dfe7de07ac7 1-105
+system/modules/bytecode.inc
+  s_c2357eac294ffa::t_1d60eb481e5043 1-67
+system/modules/debug/vars.php
+  s_c2357eac294ffa::t_ca050f7b482378 1-50
+system/modules/dsapi.php
+  s_c2357eac294ffa::t_bc9bba9bb9b0f2 1-209
+system/modules/events.php
+  s_c2357eac294ffa::t_aa2b5a85574488 1-799
+system/modules/files.php
+  s_c2357eac294ffa::t_ec7e1adfc3c626 1-159
+system/modules/funcs.php
+  s_c2357eac294ffa::t_873d392b1faef5 1-88
+system/modules/geometry.php
+  s_c2357eac294ffa::t_2fadc8eb6c4cb1 1-60
+system/modules/ini.php
+  s_c2357eac294ffa::t_bf7a1a1027a174 1-65
+system/modules/litecommand.php
+  s_c2357eac294ffa::t_1f8e6c9a2d3b27 1-314
+system/modules/mongodb.inc
+  s_c2357eac294ffa::t_31f982894db844 1-34
+system/modules/other.inc
+  s_c2357eac294ffa::t_f9de582e536d3e 1-174
+system/modules/php_TWinTaskbar.php
+  s_c2357eac294ffa::t_0c980083a34cc0 1-460
+system/modules/php_osinfo.inc
+  s_c2357eac294ffa::t_9607be12704901 1-47
+system/modules/resources.php
+  s_c2357eac294ffa::t_77761e72f3e82f 1-84
+system/modules/thearding.php
+  s_c2357eac294ffa::t_94cb4a060bba40 1-39
+system/modules/threading.inc
+  s_c2357eac294ffa::t_19e9c3d305bea4 1-182
+system/modules/winres.php
+  s_c2357eac294ffa::t_2bd49fec0d5cb2 1-48
+system/myprofile/highlight/AlienSoft.ini
+  s_c2357eac294ffa::t_0db9031d9268de 1-43
+system/myprofile/highlight/DarkStudio.ini
+  s_c2357eac294ffa::t_7b724f320552fd 1-42
+"system/myprofile/highlight/Delphi Style.ini"
+  s_c2357eac294ffa::t_f04ffe25af12d5 1-43
+system/myprofile/highlight/DevelNext.ini
+  s_c2357eac294ffa::t_91959454d95eb6 1-43
+"system/myprofile/highlight/DevelStudio Modern Style.ini"
+  s_c2357eac294ffa::t_e644df15858264 1-43
+"system/myprofile/highlight/DevelStudio Style.ini"
+  s_c2357eac294ffa::t_c3c072ca57aaa8 1-43
+system/myprofile/highlight/Grey.ini
+  s_c2357eac294ffa::t_1f32a931551e50 1-42
+system/myprofile/highlight/Java.ini
+  s_c2357eac294ffa::t_4c9f193c06d6de 1-42
+"system/myprofile/highlight/Modern Pascal Style.ini"
+  s_c2357eac294ffa::t_c6d8fb9a32ea37 1-43
+"system/myprofile/highlight/Notepad++ Style.ini"
+  s_c2357eac294ffa::t_bea9a22d2a47b4 1-42
+"system/myprofile/highlight/Ruby Style.ini"
+  s_c2357eac294ffa::t_d86acdc57c8247 1-43
+system/myprofile/highlight/Twilight.ini
+  s_c2357eac294ffa::t_c4d4c9c6bb0f56 1-43
+"system/myprofile/highlight/Visual Studio Style.ini"
+  s_c2357eac294ffa::t_44a079a157fd52 1-43
+"system/myprofile/highlight/VisualStudio Dark.ini"
+  s_c2357eac294ffa::t_3ca530ee785f0b 1-42
+system/scripts/actPanel.php
+  s_c2357eac294ffa::t_eac37a827c3438 1-50
+system/scripts/consts.php
+  s_c2357eac294ffa::t_dd49c2df9ed48d 1-65
+system/scripts/debug.php
+  s_c2357eac294ffa::t_ff55f406df75c3 1-9
+system/scripts/fmComponents.php
+  s_c2357eac294ffa::t_c6b561f1165ab3 1-3
+system/scripts/fmMain.php
+  s_c2357eac294ffa::t_a7c6f96004155c 1-2
+system/scripts/hotkeys.php
+  s_c2357eac294ffa::t_a244f458fb8893 1-78
+system/scripts/images.php
+  s_c2357eac294ffa::t_d8641d98110ba6 1-31
+system/scripts/modules.php
+  s_c2357eac294ffa::t_ff993bd50cf164 1-17
+system/start.php
+  s_c2357eac294ffa::t_538df5fff82a3f 1-83
+system/utils/dvsExe/class.php
+  s_c2357eac294ffa::t_dfc47268d88d35 1-19
+system/utils/dvsExe/info.php
+  s_c2357eac294ffa::t_030eb61d3ea62a 1-9
+system/utils/dvsExe/lang/ru/messages.php
+  s_c2357eac294ffa::t_d47e5c15f25f14 1-6
+system/utils/eval_2.4/class.php
+  s_c2357eac294ffa::t_d0b3c9e75b762e 1-915
+system/utils/eval_2.4/eval.tmp
+  s_c2357eac294ffa::t_cb2389e8e94c7e 1-4
+"system/utils/eval_2.4/scripts/DevelStudio - Включить DragAndDrop картинок.script"
+  s_c2357eac294ffa::t_3f22490cf82b19 1-39
+"system/utils/eval_2.4/scripts/PHPEditor - записать код в событие (Only Do).script"
+  s_c2357eac294ffa::t_0506a741cf9aad 1-7
+"system/utils/eval_2.4/scripts/PHPEditor - получить код события.script"
+  s_c2357eac294ffa::t_921f8d378aea28 1-7
+"system/utils/eval_2.4/scripts/Print - массив $GLOBALS.script"
+  s_c2357eac294ffa::t_823e3ac0b48b5d 1
+"system/utils/eval_2.4/scripts/Print - массив с именами всех загруженных и скомпилированных модулей.script"
+  s_c2357eac294ffa::t_951d98bfc6767a 1
+"system/utils/eval_2.4/scripts/Print - массив с именами всех констант и их значений.script"
+  s_c2357eac294ffa::t_c2445cf74a75b7 1
+"system/utils/eval_2.4/scripts/Print - массив с именами всех определённых функций.script"
+  s_c2357eac294ffa::t_c6babfb839de4e 1
+"system/utils/eval_2.4/scripts/Print - массив с именами объявленных классов.script"
+  s_c2357eac294ffa::t_5935948ec7e0cb 1
+"system/utils/eval_2.4/scripts/Project - Быстрый запуск проекта как dvsexe (без расширений).script"
+  s_c2357eac294ffa::t_28f85d6f1b82d8 1-6
+"system/utils/eval_2.4/scripts/SizeCtrl - Выравнивание выделенных компонентов по левому краю.script"
+  s_c2357eac294ffa::t_21ce1ba00910c6 1-11
+"system/utils/eval_2.4/scripts/SizeCtrl - Выравнивание выделенных компонентов по правому краю.script"
+  s_c2357eac294ffa::t_9b5f383122919d 1-11
+"system/utils/eval_2.4/scripts/SizeCtrl - Смена картинки всех выделенных компонентов.script"
+  s_c2357eac294ffa::t_1cf1f6a6f47d94 1-11
+"system/utils/eval_2.4/scripts/SizeCtrl - Смена цвета активных точек редактирования.script"
+  s_c2357eac294ffa::t_8941294a7b3eb1 1-7
+"system/utils/eval_2.4/scripts/SizeCtrl - Смена цвета неактивных точек редактирования.script"
+  s_c2357eac294ffa::t_b7f8eef1232b81 1-7
+"system/utils/eval_2.4/scripts/SizeCtrl - Смена шрифта всех выделенных компонентов.script"
+  s_c2357eac294ffa::t_6143059a8a96fe 1-8
+system/utils/fastReplace/class.php
+  s_c2357eac294ffa::t_d86e6a453bf372 1-62
+system/utils/fastReplace/info.php
+  s_c2357eac294ffa::t_3708f3c2c596a0 1-8
+system/utils/fastReplace/lang/ru/messages.php
+  s_c2357eac294ffa::t_7c09c3924956be 1-14
+system/utils/fastReplace/main.dfm
+  s_c2357eac294ffa::t_b9edf1f15dd6d0 1-657
+system/utils/fastReplace/main.php
+  s_c2357eac294ffa::t_0209892bfd5840 1-13
+system/utils/langSwitcher/class.php
+  s_c2357eac294ffa::t_3c0d5c6822699a 1-43
+system/utils/pakageMaster/class.php
+  s_c2357eac294ffa::t_e1f789cd43ab79 1-75
+system/utils/pakageMaster/lang/ru/messages.php
+  s_c2357eac294ffa::t_051643ee5517d6 1-21
+system/utils/pakageMaster/pclzip.lib.php
+  s_c2357eac294ffa::t_5cd97a15d128f7 1-5748
+system/utils/scriptsMaster/class.php
+  s_c2357eac294ffa::t_601d528611904f 1-17
+system/utils/tib/class.php
+  s_c2357eac294ffa::t_d30cbf9920c160 1-217
+system/utils/tib/fmTIB.dfm
+  s_c2357eac294ffa::t_b2c698ef665b42 1-662
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "58447a21c35674e4d9237f884946dc29523d8159",
+  "prompts": {},
+  "sessions": {
+    "s_c2357eac294ffa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a269ce-b532-7ef1-a6e0-f3ecaeb4fd9d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Ivan Stasevich <github@evsoft.dev>"
+    }
+  }
+}
