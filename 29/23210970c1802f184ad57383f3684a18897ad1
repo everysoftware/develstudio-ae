@@ -1,0 +1,21 @@
+README.md
+  s_c2357eac294ffa::t_646b67d48bb452 16-21,60
+README.ru.md
+  s_c2357eac294ffa::t_d42838a366fbe2 16-21,60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2923210970c1802f184ad57383f3684a18897ad1",
+  "prompts": {},
+  "sessions": {
+    "s_c2357eac294ffa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a269ce-b532-7ef1-a6e0-f3ecaeb4fd9d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Ivan Stasevich <github@evsoft.dev>"
+    }
+  }
+}
