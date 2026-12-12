@@ -1,0 +1,33 @@
+README.md
+  s_c2357eac294ffa::t_7803a024518052 73,79
+  s_c2357eac294ffa::t_eff268ad2cf627 56,74
+CHANGELOG.md
+  s_c2357eac294ffa::t_7803a024518052 229
+docs/CREDITS.md
+  s_c2357eac294ffa::t_7803a024518052 2,4,6,9-10,12-13,18,20-25
+  s_c2357eac294ffa::t_eff268ad2cf627 1,3,5,7-8,11,14-17,19
+README.ru.md
+  s_c2357eac294ffa::t_eff268ad2cf627 56,74
+  s_c2357eac294ffa::t_7803a024518052 73,79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ab0c015f386919cae76a9b0125c948467e058082",
+  "prompts": {},
+  "humans": {
+    "h_529fe6ff27bd38": {
+      "author": "Ivan Stasevich <github@evsoft.dev>"
+    }
+  },
+  "sessions": {
+    "s_c2357eac294ffa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a269ce-b532-7ef1-a6e0-f3ecaeb4fd9d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Ivan Stasevich <github@evsoft.dev>"
+    }
+  }
+}
