@@ -1,0 +1,19 @@
+CHANGELOG.md
+  s_c2357eac294ffa::t_ef6b0bdeaa01fd 9,13-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e20242a9834fb64488e7ddf08cf18c65536574e5",
+  "prompts": {},
+  "sessions": {
+    "s_c2357eac294ffa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a269ce-b532-7ef1-a6e0-f3ecaeb4fd9d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Ivan Stasevich <github@evsoft.dev>"
+    }
+  }
+}
