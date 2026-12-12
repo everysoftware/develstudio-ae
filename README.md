@@ -53,7 +53,7 @@ Alpha, Beta 1-3, and Beta 4 use three distinct build foundations. Alpha 1, Beta 
 
 **Build author: Ivan Alexandrovich Stasevich (Стасевич Иван Александрович), Every Software**. **Dima Skripov / Dmitry Alekseevich Skripov (Скрипов Дмитрий Алексеевич)** is his pseudonym, which appears in the application and its files.
 
-Original DevelStudio and SoulEngine: **Dmitry Gennadyevich Zaytsev (Зайцев Дмитрий Геннадьевич), Dim-S SoftWare**. The About dialog also credits Andrey Zenin. `license.txt` lists contributions from DevelStudio Kashaket Edition and Lonadels Edition; individual component and library credits are preserved.
+Original DevelStudio and SoulEngine: **Dmitry Gennadyevich Zaytsev (Зайцев Дмитрий Геннадьевич), Dim-S SoftWare**. The About dialog also credits Andrey Zenin. See [Acknowledgements](docs/CREDITS.md) for thanks to the developers of DevelStudio Kashaket Edition, Lonadels Edition, and the bundled components.
 
 ## Community
 
@@ -70,9 +70,10 @@ Legacy scripts use Windows-1251. `.gitattributes` stores them as UTF-8 in Git an
 | `ext/` | PHP extensions |
 | `demos/` | Examples |
 | `classes/` | Additional classes |
-| `history.txt` | Bundled changelog |
+| [CHANGELOG.md](CHANGELOG.md) | Version history |
+| [docs/CREDITS.md](docs/CREDITS.md) | Acknowledgements |
 | `docs/screenshots/` | Screenshots across versions |
 
 ## Licensing
 
-According to [license.txt](license.txt), SoulEngine (`core/`) is BSD-licensed and the IDE (`system/`) is GPL v3.0. Exceptions: `system/models/compile.phb`, `system/models/codegen.phb`, `system/blanks/loader.phb`; the bundled document permits unrestricted redistribution of these files. Attribution and license identification are required when using modules. Third-party libraries retain their own terms.
+Under the distribution's stated licensing terms, SoulEngine (`core/`) is BSD-licensed and the IDE (`system/`) is GPL v3.0. Exceptions: `system/models/compile.phb`, `system/models/codegen.phb`, `system/blanks/loader.phb`; the bundled document permits unrestricted redistribution of these files. Attribution and license identification are required when using modules. Third-party libraries retain their own terms.
